@@ -1,0 +1,192 @@
+{
+  "checks": [
+    {
+      "detail": "10 comparisons",
+      "name": "constant_square",
+      "ok": true
+    },
+    {
+      "detail": "3 comparisons",
+      "name": "constant_decimals",
+      "ok": true
+    },
+    {
+      "detail": "608 comparisons",
+      "name": "scalar_inequality",
+      "ok": true
+    },
+    {
+      "detail": "5 comparisons",
+      "name": "small_s_criterion",
+      "ok": true
+    },
+    {
+      "detail": "11777 comparisons",
+      "name": "planar_inequality",
+      "ok": true
+    },
+    {
+      "detail": "91 comparisons",
+      "name": "witness_identities",
+      "ok": true
+    },
+    {
+      "detail": "628 comparisons",
+      "name": "witness_radius",
+      "ok": true
+    },
+    {
+      "detail": "3474 comparisons",
+      "name": "witness_norms",
+      "ok": true
+    },
+    {
+      "detail": "4885 comparisons",
+      "name": "sup_norm_witness",
+      "ok": true
+    },
+    {
+      "detail": "1235 comparisons",
+      "name": "absolute_sum_witness",
+      "ok": true
+    },
+    {
+      "detail": "6867 comparisons",
+      "name": "retraction_witness",
+      "ok": true
+    },
+    {
+      "detail": "3830 comparisons",
+      "name": "l1_and_dual",
+      "ok": true
+    },
+    {
+      "detail": "42 comparisons",
+      "name": "breach_row",
+      "ok": true
+    },
+    {
+      "detail": "19506 comparisons",
+      "name": "breach_grid",
+      "ok": true
+    },
+    {
+      "detail": "3 comparisons",
+      "name": "breach_decimals",
+      "ok": true
+    },
+    {
+      "detail": "k/10^4 < 1/2",
+      "name": "breach_below_half",
+      "ok": true
+    },
+    {
+      "detail": "136 comparisons",
+      "name": "breach_sensitivity",
+      "ok": true
+    },
+    {
+      "detail": "231 comparisons",
+      "name": "projection_identity",
+      "ok": true
+    },
+    {
+      "detail": "670 comparisons",
+      "name": "two_norms",
+      "ok": true
+    },
+    {
+      "detail": "both enclosure ends give the same floor",
+      "name": "positivity_floor_determined",
+      "ok": true
+    },
+    {
+      "detail": "8 comparisons",
+      "name": "positivity_constant",
+      "ok": true
+    },
+    {
+      "detail": "interval is nonempty",
+      "name": "lower_below_upper",
+      "ok": true
+    },
+    {
+      "detail": "14 of 14 rejected",
+      "name": "mutants_rejected",
+      "ok": true
+    },
+    {
+      "detail": "{'c_lo_4': '0.8416', 'c_hi_4': '0.8417', 'gap_lower_4': '0.3416', 'breach_dec_4': '0.4757', 'pos_dec_4': '0.2335'}",
+      "name": "decimal_strings",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "breach_dec_4": {
+      "auxiliary": false,
+      "key": "breach_dec_4",
+      "note": "25/sqrt(2762) rounded up to four digits",
+      "ratio": null,
+      "raw": "0.4757",
+      "tex": "0.4757",
+      "word": null
+    },
+    "c_hi_4": {
+      "auxiliary": false,
+      "key": "c_hi_4",
+      "note": "c = sqrt(243/343) rounded up to four digits",
+      "ratio": null,
+      "raw": "0.8417",
+      "tex": "0.8417",
+      "word": null
+    },
+    "c_lo_4": {
+      "auxiliary": false,
+      "key": "c_lo_4",
+      "note": "c = sqrt(243/343) rounded down to four digits",
+      "ratio": null,
+      "raw": "0.8416",
+      "tex": "0.8416",
+      "word": null
+    },
+    "exact_checks": {
+      "auxiliary": false,
+      "key": "exact_checks",
+      "note": "exact comparisons evaluated by the main run",
+      "ratio": null,
+      "raw": "54009",
+      "tex": "54{,}009",
+      "word": "fifty-four thousand nine"
+    },
+    "gap_lower_4": {
+      "auxiliary": false,
+      "key": "gap_lower_4",
+      "note": "c - 1/2 rounded down to four digits",
+      "ratio": null,
+      "raw": "0.3416",
+      "tex": "0.3416",
+      "word": null
+    },
+    "mutants_caught": {
+      "auxiliary": false,
+      "key": "mutants_caught",
+      "note": "planted false constants rejected by the same checks",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "pos_dec_4": {
+      "auxiliary": false,
+      "key": "pos_dec_4",
+      "note": "1/(1/c + sqrt(2)(1/c + 1)) rounded down to four digits",
+      "ratio": null,
+      "raw": "0.2335",
+      "tex": "0.2335",
+      "word": null
+    }
+  }
+}
