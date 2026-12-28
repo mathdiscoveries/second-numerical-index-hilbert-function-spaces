@@ -117,6 +117,27 @@ sources:
     relationship: background
     author_endorsement: n/a
     note: "Springer Lecture Notes in Mathematics 1166 (1986), pp. 129-157. Foundational skew-Hermitian Lie algebra context reviewed via Google Scholar snippet during prior-work screening; paywalled Springer LNM full text unread; no result in this package depends on it."
+  - title: "The group of isometries of a Banach space and duality"
+    authors:
+      - "Miguel Martin"
+    id: "arXiv:0809.3644"
+    type: paper
+    location: "https://arxiv.org/abs/0809.3644"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Numerical index and duality"
+    authors:
+      - "Konstantin Boyko"
+      - "Vladimir Kadets"
+      - "Miguel Martin"
+      - "Dirk Werner"
+    id: "arXiv:math/0509374"
+    type: paper
+    location: "https://arxiv.org/abs/math/0509374"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
 
 related_formalizations:
   - id: "https://doi.org/10.5281/zenodo.25377688"
