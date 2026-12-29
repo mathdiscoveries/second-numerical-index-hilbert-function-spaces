@@ -764,7 +764,7 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "SecondNumericalIndexHilbertFunctionSpaces/Sanity.lean",
   "source_files": 15,
-  "sources_sha256": "3153d6925af042136a026e6963dc7f2717452d353c2dc0e21b30019fab46723c",
+  "sources_sha256": "c1a582d7e7dd78ede5de90b0f270a4304840ac2a8d7bb1b5c02d224bc1210bac",
   "per_file_sha256": {
     "SecondNumericalIndexHilbertFunctionSpaces.lean": "ef872e889cd24c5673b48d7712d8b8b75d49c30d99b5ab7e72ac58f4952931c2",
     "SecondNumericalIndexHilbertFunctionSpaces/Basic.lean": "adae9e74ea09cfc2f2e7bc1962e500af86449716eceac3902e9d229a6fef8447",
@@ -780,10 +780,10 @@
     "SecondNumericalIndexHilbertFunctionSpaces/Sanity.lean": "101e2cfe9cb9cb29943e72407d7064dc6e4d14d13be6ddda4a317fc1322de931",
     "SecondNumericalIndexHilbertFunctionSpaces/SequenceSpaces.lean": "aa3d53450d4c0761af1539cd685fc2e88df1ae1a83d8b541364a32ef640842f5",
     "SecondNumericalIndexHilbertFunctionSpaces/TopologicalDichotomy.lean": "7ef6363fdc0d81dca921c0c61b90bacd75ed492198a67576f22683916f05aa0f",
-    "SecondNumericalIndexHilbertFunctionSpaces/Verify.lean": "5387ce991179048a6b2e91512879b00e02d36a1cd6b62ae8fb21b32fcb103db1"
+    "SecondNumericalIndexHilbertFunctionSpaces/Verify.lean": "14eda3d0630abba33ff7127f70f8383c9214349a7a60c0571879e19e7d1fc1c0"
   },
   "inputs_sha256": {
-    "SecondNumericalIndexHilbertFunctionSpaces/Verify.lean": "5387ce991179048a6b2e91512879b00e02d36a1cd6b62ae8fb21b32fcb103db1",
+    "SecondNumericalIndexHilbertFunctionSpaces/Verify.lean": "14eda3d0630abba33ff7127f70f8383c9214349a7a60c0571879e19e7d1fc1c0",
     "SecondNumericalIndexHilbertFunctionSpaces.lean": "ef872e889cd24c5673b48d7712d8b8b75d49c30d99b5ab7e72ac58f4952931c2",
     "SecondNumericalIndexHilbertFunctionSpaces/Basic.lean": "adae9e74ea09cfc2f2e7bc1962e500af86449716eceac3902e9d229a6fef8447",
     "SecondNumericalIndexHilbertFunctionSpaces/ContinuousMapLie.lean": "c4995944f9612c61fde20418cfa9eb97baee7fdc2422a75e738c3aa7ce39e676",

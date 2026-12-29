@@ -2,7 +2,7 @@
 
 ## Coverage Summary
 
-Claims `CL-01` through `CL-07` (companion archive: <https://mathdiscoveries.org/results/second-numerical-index-hilbert-function-spaces>) are formalized unconditionally across **32 compared pure-kernel Lean 4 declarations** (14 theorems, 7 propositions, 9 corollaries, and 2 lemmas: 30 main claims marked `is_main: true` in `SecondNumericalIndexHilbertFunctionSpaces/fidelity.json` and 2 supporting lemmas: `isFSpace_of_isBasicallyDisconnected`, `isFSpace_no_nonIsolated_gDelta`) specified in `Challenge.lean` / `comparator.json` and proved in `Solution.lean` and the `SecondNumericalIndexHilbertFunctionSpaces` library (`Solution.lean` and the proved library use zero `sorry`, zero `native_decide`, and standard axioms `{propext, Classical.choice, Quot.sound}` only; `Challenge.lean` intentionally holds 32 Palomar Comparator `sorry` placeholders).
+Claims `CL-01` through `CL-07` (companion archive: <https://mathdiscoveries.org/results/second-numerical-index-hilbert-function-spaces>) are formalized unconditionally across **32 compared pure-kernel Lean 4 declarations** (14 theorems, 7 propositions, 9 corollaries, and 2 supporting lemmas: `isFSpace_of_isBasicallyDisconnected`, `isFSpace_no_nonIsolated_gDelta`) specified in `Challenge.lean` / `comparator.json` and proved in `Solution.lean` and the `SecondNumericalIndexHilbertFunctionSpaces` library (`Solution.lean` and the proved library use zero `sorry`, zero `native_decide`, and standard axioms `{propext, Classical.choice, Quot.sound}` only; `Challenge.lean` intentionally holds 32 Palomar Comparator `sorry` placeholders).
 
 ## Primary Antecedents and Provenance
 
