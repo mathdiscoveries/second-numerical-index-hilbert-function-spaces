@@ -54,7 +54,7 @@ noncomputable def secondNumericalIndex (X : Type*) [NormedAddCommGroup X]
 
 end CoreDefs
 
-/-- Skew-symmetry of a bounded real-linear operator on an arbitrary real Hilbert space `H`. -/
+/-- Skew-symmetry of a bounded real-linear operator on an arbitrary real inner product space `H`. -/
 def IsSkewAdjoint {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℝ H]
     (L : H →L[ℝ] H) : Prop :=
   ∀ u v : H, inner ℝ u (L v) = -inner ℝ (L u) v

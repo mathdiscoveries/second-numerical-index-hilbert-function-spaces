@@ -252,7 +252,7 @@ theorem continuousMap_bump_state_le (T : C(K, H) →L[ℝ] C(K, H)) (t : K)
 end SOTMultiplier
 
 /-- Proposition 5.1 (`CL-06(1)`): Exact Lie algebra characterization of `Z(C(K, H))` for every
-nonempty compact Hausdorff `K` and arbitrary real inner product space `H`. -/
+compact Hausdorff `K` and arbitrary real inner product space `H`. -/
 theorem cl06_lie_algebra {K H : Type*} [TopologicalSpace K] [CompactSpace K] [T2Space K]
     [NormedAddCommGroup H] [InnerProductSpace ℝ H] (T : C(K, H) →L[ℝ] C(K, H)) :
     numericalRadius T = 0 ↔

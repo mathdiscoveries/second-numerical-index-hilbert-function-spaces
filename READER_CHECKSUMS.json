@@ -4,9 +4,9 @@
   "files": [
     {
       "path": "Challenge.lean",
-      "source_sha256": "4117e59a9710b26163423b9b4b76454296b1f4833138e0858325ef8b4f07fc67",
+      "source_sha256": "8ca5bb9c400ad054cb2f298094a21d2a36983ec4288a93b21dc613024c41b013",
       "source_lines": 492,
-      "reader_sha256": "4117e59a9710b26163423b9b4b76454296b1f4833138e0858325ef8b4f07fc67",
+      "reader_sha256": "8ca5bb9c400ad054cb2f298094a21d2a36983ec4288a93b21dc613024c41b013",
       "reader_lines": 492,
       "summary": "Comments edited after the audit; Lean code unchanged.",
       "dossier_sha256": "511082574be9bb3f6d90cecd83d7a7b54ae32534c263dded7c5f097ef25f4860",
@@ -166,9 +166,9 @@
     },
     {
       "path": "SecondNumericalIndexHilbertFunctionSpaces/ContinuousMapLie.lean",
-      "source_sha256": "6b1000e3b2ace55f81dc564585ffcfe97a497be23e1c9925fdb3f30929a8814a",
+      "source_sha256": "c4995944f9612c61fde20418cfa9eb97baee7fdc2422a75e738c3aa7ce39e676",
       "source_lines": 955,
-      "reader_sha256": "6b1000e3b2ace55f81dc564585ffcfe97a497be23e1c9925fdb3f30929a8814a",
+      "reader_sha256": "c4995944f9612c61fde20418cfa9eb97baee7fdc2422a75e738c3aa7ce39e676",
       "reader_lines": 955,
       "summary": "Comments edited after the audit; Lean code unchanged.",
       "dossier_sha256": "bdc4d3ac48a57a043bdf7c437d1ea8c57b76d1ef7f7bbd9c8b75f893460fa28b",
@@ -237,12 +237,12 @@
     },
     {
       "path": "SecondNumericalIndexHilbertFunctionSpaces/Defs.lean",
-      "source_sha256": "44e2e4b871d40454225db760bfcafc6e7f0f4300d28c4f918ad0267a1752bc5b",
+      "source_sha256": "ad959fb7a1f88a08cd9069433af57539e4f54013cc0af464be83258d6e6cfdb2",
       "source_lines": 163,
-      "reader_sha256": "44e2e4b871d40454225db760bfcafc6e7f0f4300d28c4f918ad0267a1752bc5b",
+      "reader_sha256": "ad959fb7a1f88a08cd9069433af57539e4f54013cc0af464be83258d6e6cfdb2",
       "reader_lines": 163,
       "summary": "Comments edited after the audit; Lean code unchanged.",
-      "dossier_sha256": "d70f4ed4803fe3283b9dd71e52065e14aa2e98adab6bc1ec1f2676e3fe6f98cf",
+      "dossier_sha256": "44e2e4b871d40454225db760bfcafc6e7f0f4300d28c4f918ad0267a1752bc5b",
       "dossier_code_sha256": "d2566eb638e2a7948cc957c03ec381074d605f1db505ca37578c4b23b76225cd",
       "dossier_doc_slots": [
         [
@@ -325,6 +325,10 @@
           false,
           "decl_doc"
         ]
+      ],
+      "dossier_sha256s": [
+        "44e2e4b871d40454225db760bfcafc6e7f0f4300d28c4f918ad0267a1752bc5b",
+        "d70f4ed4803fe3283b9dd71e52065e14aa2e98adab6bc1ec1f2676e3fe6f98cf"
       ]
     },
     {
@@ -1414,15 +1418,15 @@
       "path": "SecondNumericalIndexHilbertFunctionSpaces/fidelity.json",
       "source_sha256": "691fb449641377b09dda2a484a20f58a54c8bee754d96d8e5e466b9f4ca9f1ee",
       "source_lines": 695,
-      "reader_sha256": "f2085011c5bcb94c8f11534b951b4c489c9658d2b110c771cf9c593234953ebf",
+      "reader_sha256": "b3bc44992e4bb504316eb5dffbaef5ceddf6af648f734638a89c4d4a02042ad3",
       "reader_lines": 678,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "SecondNumericalIndexHilbertFunctionSpaces/receipt.json",
-      "source_sha256": "b82239bb0a6fda07da57fd7d215c13a3b2d3a6a26b26cada833fa30ea2a795f4",
-      "source_lines": 4561,
-      "reader_sha256": "1db23851bbb1c291e6fccaaf97831a0ea0d23a6669395acf04be08fe9ce4c4b2",
+      "source_sha256": "6db9733796c9657230511b41882b12a94622093cfd4bb07e201293ebbbab51a0",
+      "source_lines": 4562,
+      "reader_sha256": "cd269cdcbfb0f3fcc271538117bd4d11e2c4c215ea7215cd153aa6445e20534c",
       "reader_lines": 4244,
       "summary": "standalone reader metadata export"
     },
