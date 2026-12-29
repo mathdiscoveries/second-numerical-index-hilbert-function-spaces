@@ -1,609 +1,678 @@
 {
   "schema_version": 2,
   "discipline": "pure-math",
-  "spec_module": "Challenge",
-  "target": "SecondNumericalIndexHilbertFunctionSpaces",
-  "sources_sha256": "56bf4f221da53485f51562f973ad925511f9bfe334a0a033d14edd11ecbb2d35",
+  "sources_sha256": "4724dfcd7309a16d2313e197af16b68dd33921fb02c588d7e4f7337fb468e455",
+  "scope": {
+    "axiom_reports": 194,
+    "specification_definitions": 0,
+    "compared_theorems": 32,
+    "supporting": 162,
+    "note": "axiom_reports counts the standalone #print axioms queries in Verify.lean, not all declarations. The breakdown covers only names on that list. Helpers may appear solely through dependencies."
+  },
   "claims": [
     {
+      "id": "CL-01.01",
       "claim_id": "CL-01.01",
-      "informal_statement": "For every type `Γ` with decidable equality and at least two elements (`Nontrivial Γ`) and every real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, on `X = c0SeqSubspace Γ H`: (i) there exists a continuous real-linear contractive projection `P : B(X) → B(X)` (`‖P T‖ ≤ ‖T‖`, `v(P T) = 0`, `v(T) = 0 → P T = T`) satisfying `‖T - P T‖ ≤ Real.sqrt (343 / 243) * v(T)`; (ii) `v(T) = 0` holds if and only if `T` acts coordinatewise via a norm-bounded family of skew-adjoint operators `L : Γ → B(H)`; and (iii) `secondNumericalIndex X = Real.sqrt (243 / 343)`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": true,
+      "informal_statement": "For every type `Γ` with decidable equality and at least two elements (`Nontrivial Γ`) and every real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, on `X = c0SeqSubspace Γ H`: (i) there exists a continuous real-linear contractive projection `P : B(X) → B(X)` (`‖P T‖ ≤ ‖T‖`, `v(P T) = 0`, `v(T) = 0 → P T = T`) satisfying `‖T - P T‖ ≤ Real.sqrt (343 / 243) * v(T)`; (ii) `v(T) = 0` holds if and only if `T` acts coordinatewise via a norm-bounded family of skew-adjoint operators `L : Γ → B(H)`; and (iii) `secondNumericalIndex X = Real.sqrt (243 / 343)`.",
       "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl01_c0",
       "lean_statement_sha256": "4f8ee87ed8d16a98f26c7afdf84167febab081e30ee0273097993635f0a59806",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "The cofinite limit in c0SeqSubspace cuts out exactly the families vanishing at infinity. For nontrivial Γ with decidable equality and complete H of real rank at least two, the same continuous linear P contracts, takes values in Z, fixes Z and meets the residual bound. The equivalence quantifies over all coordinates with one uniform bound, and the last conjunct gives the exact index.",
       "witness_coverage": "required",
       "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl01_c0_nonvacuous"
     },
     {
-      "claim_id": "CL-01.03",
-      "informal_statement": "For every type `Γ` with decidable equality and at least two elements (`Nontrivial Γ`) and every real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, on `X = lp (fun _ : Γ => H) 1`: (i) there exists a continuous real-linear contractive projection `P : B(X) → B(X)` (`‖P U‖ ≤ ‖U‖`, `v(P U) = 0`, `v(U) = 0 → P U = U`) satisfying `‖U - P U‖ ≤ Real.sqrt (343 / 243) * v(U)`; (ii) `v(U) = 0` holds if and only if `U` acts coordinatewise via a norm-bounded family of skew-adjoint operators `L : Γ → B(H)`; and (iii) `secondNumericalIndex X = Real.sqrt (243 / 343)`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
-      "is_main": true,
-      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl01_ell1",
-      "lean_statement_sha256": "034c6a8ad34096208f9eb24fb7a49961947a9321807b8aef8c217d3d2bd89beb",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl01_ell1_nonvacuous"
-    },
-    {
+      "id": "CL-01.02",
       "claim_id": "CL-01.02",
-      "informal_statement": "For every type `Γ` with decidable equality and at least two elements (`Nontrivial Γ`) and every real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, on `X = lp (fun _ : Γ => H) ⊤`: (i) there exists a continuous real-linear contractive projection `P : B(X) → B(X)` (`‖P T‖ ≤ ‖T‖`, `v(P T) = 0`, `v(T) = 0 → P T = T`) satisfying `‖T - P T‖ ≤ Real.sqrt (343 / 243) * v(T)`; (ii) `v(T) = 0` holds if and only if `T` acts coordinatewise via a norm-bounded family of skew-adjoint operators `L : Γ → B(H)`; and (iii) `secondNumericalIndex X = Real.sqrt (243 / 343)`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": true,
+      "informal_statement": "For every type `Γ` with decidable equality and at least two elements (`Nontrivial Γ`) and every real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, on `X = lp (fun _ : Γ => H) ⊤`: (i) there exists a continuous real-linear contractive projection `P : B(X) → B(X)` (`‖P T‖ ≤ ‖T‖`, `v(P T) = 0`, `v(T) = 0 → P T = T`) satisfying `‖T - P T‖ ≤ Real.sqrt (343 / 243) * v(T)`; (ii) `v(T) = 0` holds if and only if `T` acts coordinatewise via a norm-bounded family of skew-adjoint operators `L : Γ → B(H)`; and (iii) `secondNumericalIndex X = Real.sqrt (243 / 343)`.",
       "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl01_ellInf",
       "lean_statement_sha256": "64bbb75c7b93e9fb4f5225573910b64ef4891cee77f68805fe63de44250a76b2",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "The exponent ⊤ gives all bounded families with the supremum norm, including on uncountable Γ. The rank and index hypotheses match. The four conditions on P give the stated projection and error estimate. The iff uses uniformly bounded skew blocks acting on every input, and the index is √(243/343).",
       "witness_coverage": "required",
       "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl01_ellInf_nonvacuous"
     },
     {
-      "claim_id": "CL-01.05",
-      "informal_statement": "For every finite compact Hausdorff space `K` with at least two points (`Nontrivial K`) and every real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, `secondNumericalIndex C(K, H) = Real.sqrt (243 / 343)`.",
+      "id": "CL-01.03",
+      "claim_id": "CL-01.03",
+      "is_main": true,
+      "informal_statement": "For every type `Γ` with decidable equality and at least two elements (`Nontrivial Γ`) and every real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, on `X = lp (fun _ : Γ => H) 1`: (i) there exists a continuous real-linear contractive projection `P : B(X) → B(X)` (`‖P U‖ ≤ ‖U‖`, `v(P U) = 0`, `v(U) = 0 → P U = U`) satisfying `‖U - P U‖ ≤ Real.sqrt (343 / 243) * v(U)`; (ii) `v(U) = 0` holds if and only if `U` acts coordinatewise via a norm-bounded family of skew-adjoint operators `L : Γ → B(H)`; and (iii) `secondNumericalIndex X = Real.sqrt (243 / 343)`.",
+      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl01_ell1",
+      "lean_statement_sha256": "034c6a8ad34096208f9eb24fb7a49961947a9321807b8aef8c217d3d2bd89beb",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl01_finite_K",
-      "lean_statement_sha256": "3112a89bd3d77c1a9892ce80760f00166f29a7b1c58a0230e3cd44dc728bc741",
+      "justification": "At exponent one the norm is the sum of coordinate norms. With the stated rank and index assumptions, Lean proves contractivity, zero radius of every image, fixation and the √(343/243) residual for one P. It proves both directions of the bounded diagonal description and the sharp equality.",
       "witness_coverage": "required",
-      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl01_finite_K_nonvacuous"
+      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl01_ell1_nonvacuous"
     },
     {
+      "id": "CL-01.04",
       "claim_id": "CL-01.04",
-      "informal_statement": "For every singleton type `Γ` (`Unique Γ`) and every nonzero real Hilbert space `H` (`Nontrivial H`), `secondNumericalIndex (lp (fun _ : Γ => H) 1) = 1`, `secondNumericalIndex (c0SeqSubspace Γ H) = 1`, and `secondNumericalIndex (lp (fun _ : Γ => H) ⊤) = 1`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": true,
+      "informal_statement": "For every singleton type `Γ` (`Unique Γ`) and every nonzero real Hilbert space `H` (`Nontrivial H`), `secondNumericalIndex (lp (fun _ : Γ => H) 1) = 1`, `secondNumericalIndex (c0SeqSubspace Γ H) = 1`, and `secondNumericalIndex (lp (fun _ : Γ => H) ⊤) = 1`.",
       "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl01_singleton",
       "lean_statement_sha256": "1dc617cb3aa6d4e0a96f8a02a0fe4730aebef827907b9de604d480511d17cbe9",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Unique Γ supplies a single site. Evaluation there identifies each space isometrically with H. The three equalities hold simultaneously for any nonzero real Hilbert space, including dimension one.",
       "witness_coverage": "required",
       "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl01_singleton_nonvacuous"
     },
     {
-      "claim_id": "CL-01.06",
-      "informal_statement": "For every discrete topological space `Γ` with at least two points (`Nontrivial Γ`) and every finite-dimensional real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, `secondNumericalIndex C(StoneCech Γ, H) = Real.sqrt (243 / 343)`.",
+      "id": "CL-01.05",
+      "claim_id": "CL-01.05",
+      "is_main": true,
+      "informal_statement": "For every finite compact Hausdorff space `K` with at least two points (`Nontrivial K`) and every real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, `secondNumericalIndex C(K, H) = Real.sqrt (243 / 343)`.",
+      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl01_finite_K",
+      "lean_statement_sha256": "3112a89bd3d77c1a9892ce80760f00166f29a7b1c58a0230e3cd44dc728bc741",
       "fidelity": "exact",
       "counts_as_lean": true,
+      "justification": "Finite, compact, Hausdorff and nontrivial are explicit on K. The isometry with the supremum sequence space gives the claimed equality for complete H of rank at least two without a finite dimension bound on H.",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl01_finite_K_nonvacuous"
+    },
+    {
+      "id": "CL-01.06",
+      "claim_id": "CL-01.06",
       "is_main": true,
+      "informal_statement": "For every discrete topological space `Γ` with at least two points (`Nontrivial Γ`) and every finite-dimensional real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, `secondNumericalIndex C(StoneCech Γ, H) = Real.sqrt (243 / 343)`.",
       "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl01_stoneCech",
       "lean_statement_sha256": "e7e9f5c32faf70d1e902d26baffc85caf37abc8fd30ced65280e07b41bbb64d0",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "The compactification is StoneCech of an arbitrary nontrivial discrete Γ. The finite dimension and rank conditions are on H. Extension into a compact ball identifies the continuous function space with the bounded families and gives the exact value.",
       "witness_coverage": "required",
       "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl01_stoneCech_nonvacuous"
     },
     {
-      "claim_id": "CL-02.04",
-      "informal_statement": "For every σ-finite measure space `(Ω, μ)` with `Module.rank ℝ (Lp ℝ ⊤ μ) ≥ 2` and every finite-dimensional real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, on `X = Lp H ⊤ μ`: (i) there exists a continuous real-linear contractive projection `P : B(X) → B(X)` (`‖P T‖ ≤ ‖T‖`, `v(P T) = 0`, `v(S) = 0 → P S = S`) satisfying `‖T - P T‖ ≤ Real.sqrt (343 / 243) * v(T)`; (ii) `secondNumericalIndex X = Real.sqrt (243 / 343)`; and (iii) `v(S) = 0 ↔ IsLinftySkewMultiplier μ S` for every `S : B(X)`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
+      "id": "CL-02.07",
+      "claim_id": "CL-02.07",
       "is_main": true,
-      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl02_Linfty_sigmaFinite",
-      "lean_statement_sha256": "292ee7196dcaf0809a8cb5e09117be3c8f934b3ebc711c3011ad2c3fdedee530",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl02_Linfty_sigmaFinite_nonvacuous"
-    },
-    {
-      "claim_id": "CL-02.05",
-      "informal_statement": "For every σ-finite measure space `(Ω, μ)` with `Module.rank ℝ (Lp ℝ ⊤ μ) ≥ 2`, `secondNumericalIndex (Lp ℂ ⊤ μ) = Real.sqrt (243 / 343)` (with `Lp ℂ ⊤ μ` regarded as a real Banach space).",
-      "fidelity": "exact",
-      "counts_as_lean": true,
-      "is_main": true,
-      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl02_complex_Linfty",
-      "lean_statement_sha256": "823b8352f8cc6d7ea5c572cd20a091d68598a87914f2022066feac38bb62c234",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl02_complex_Linfty_nonvacuous"
-    },
-    {
-      "claim_id": "CL-02.03",
-      "informal_statement": "For every nonempty compact Hausdorff extremally disconnected space `K` and every finite-dimensional real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, there exists a continuous real-linear contractive projection `P : B(C(K, H)) → B(C(K, H))` (`‖P T‖ ≤ ‖T‖`, `v(P T) = 0`, `v(S) = 0 → P S = S`) satisfying `‖T - P T‖ ≤ Real.sqrt (343 / 243) * v(T)`, and whenever `Nontrivial K`, `secondNumericalIndex C(K, H) = Real.sqrt (243 / 343)`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
-      "is_main": true,
-      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl02_extremally_disconnected",
-      "lean_statement_sha256": "1c278fe27459279ff87bc1f42e44e9fd23b7bb3519a1e8537fce43a9c496538e",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl02_extremally_disconnected_nonvacuous"
-    },
-    {
-      "claim_id": "CL-02.01",
       "informal_statement": "For every compact Hausdorff space `K` with at least two points (`Nontrivial K`) and every real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, `secondNumericalIndex C(K, H) ≤ Real.sqrt (243 / 343)`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
-      "is_main": true,
       "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl02_universal_upper",
       "lean_statement_sha256": "615691064fa904a3402f01961ce9411db9a02a98c5268e81dc6c685b5a2a8405",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "The theorem bounds the index from above by √(243/343) on every nontrivial compact Hausdorff K. Real Hilbert rank at least two suffices, including infinite rank.",
       "witness_coverage": "required",
       "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl02_universal_upper_nonvacuous"
     },
     {
-      "claim_id": "CL-03.07",
-      "informal_statement": "For every uncountable type `D` and every finite-dimensional real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, `K = StoneCech (OnePointLindelofization D)` is basically disconnected, is an `F`-space, has every `G_δ` singleton open, has `{stoneCechUnit none}ᶜ` not `C*`-embedded in `K`, and satisfies `secondNumericalIndex C(K, H) = 1 / 2`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
+      "id": "CL-02.08",
+      "claim_id": "CL-02.08",
       "is_main": true,
-      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl03_basically_disconnected_witness",
-      "lean_statement_sha256": "99714dfb688a12c96569504940bcf1d76180734afa7e5ab267eccaeb9d768ddc",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl03_basically_disconnected_witness_nonvacuous"
-    },
-    {
-      "claim_id": "CL-03.01",
-      "informal_statement": "For every nonempty compact Hausdorff space `K`, every finite-dimensional real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, and every closed `F ⊆ K` such that `Fᶜ` is not `C*`-embedded in `K` (`¬ IsCStarEmbedded Fᶜ`), if either there is a continuous retraction `r : C(K, K)` into `F` (`∀ t, r t ∈ F` and `∀ t ∈ F, r t = t`) or a contractive real-linear operator `E : B(C(K, H))` (`‖E‖ ≤ 1`) fixing values on `F` (`∀ x t, t ∈ F → E x t = x t`) and mapping every function constant (`= v`) on `F` to the constant function `v` on all of `K`, then there exists `T : B(C(K, H))` with `v(T) = 1` and `quotientNorm T = 2`, and `secondNumericalIndex C(K, H) = 1 / 2`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
-      "is_main": true,
-      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl03_retraction_criterion",
-      "lean_statement_sha256": "2e51e68e83fe768a006358ae8a363643c669a01043757464d42f11fca576170a",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl03_retraction_criterion_nonvacuous"
-    },
-    {
-      "claim_id": "CL-03.04",
-      "informal_statement": "For every finite-dimensional real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, there exists a continuous surjection `q : C(StoneCech ℕ, OnePoint ℕ)`, `secondNumericalIndex C(StoneCech ℕ, H) = Real.sqrt (243 / 343)`, and `1 / 2 < Real.sqrt (243 / 343)`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
-      "is_main": true,
-      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl03_stoneCech_nat_contrast",
-      "lean_statement_sha256": "889bcc5a0a2693ce0ee4180b65d9bdf4a641e8ec238f47ccbe7559146ab4e145",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl03_stoneCech_nat_contrast_nonvacuous"
-    },
-    {
-      "claim_id": "CL-03.03",
-      "informal_statement": "For every uncountable type `ι` and every finite-dimensional real Hilbert space `H` with `Module.rank ℝ H ≥ 2`: no singleton in `ι → Set.Icc (0 : ℝ) 1` is `G_δ` and `secondNumericalIndex C(ι → Set.Icc (0 : ℝ) 1, H) = 1 / 2`; no singleton in `ι → Bool` is `G_δ` and `secondNumericalIndex C(ι → Bool, H) = 1 / 2`; and for every discrete topology on `ι`, every `G_δ` singleton in `OnePoint ι` is open and `secondNumericalIndex C(OnePoint ι, H) = 1 / 2`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
-      "is_main": true,
-      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl03_zfc_witnesses_cubes_onePoint",
-      "lean_statement_sha256": "cd29f44b45e0cce80fee594e31e5e658f7ba598c9e98d509c94d708d70715cdf",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl03_zfc_witnesses_cubes_onePoint_nonvacuous"
-    },
-    {
-      "claim_id": "CL-04.04",
-      "informal_statement": "For every positive measure space `(Ω, μ)` with `Module.rank ℝ (Ω →₁[μ] ℝ) ≥ 2` and every separable real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, `secondNumericalIndex (Ω →₁[μ] H) = Real.sqrt (243 / 343)`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
-      "is_main": true,
-      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl04_L1_exact_index",
-      "lean_statement_sha256": "25a958ed002300eceb49f0fe58b3938abf273bd4303598711f4546f8d4f9f3d2",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl04_L1_exact_index_nonvacuous"
-    },
-    {
-      "claim_id": "CL-04.01",
-      "informal_statement": "For every positive measure space `(Ω, μ)` (not assumed σ-finite) and every separable real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, on `X = Ω →₁[μ] H`, there exist a maximal essentially disjoint family `ℱ` of finite-positive-measure measurable sets (`IsMaxEssDisjFamily μ ℱ`) and a continuous real-linear contractive idempotent projection `P : B(X) → B(X)` (`‖P U‖ ≤ ‖U‖`, `IsLocalSkewMultiplier μ ℱ (P U)`, `v(P U) = 0`, `P (P U) = P U`) satisfying `‖U - P U‖ ≤ Real.sqrt (343 / 243) * v(U)`, and for every `S : B(X)`, `v(S) = 0 ↔ IsLocalSkewMultiplier μ ℱ S`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
-      "is_main": true,
-      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl04_L1_projection_and_residual",
-      "lean_statement_sha256": "f0b67ab8756e53d4dd8343dbd1c5eb569bf7e7a9394c85a694adc0c46c4bdbb6",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl04_L1_projection_and_residual_nonvacuous"
-    },
-    {
-      "claim_id": "CL-04.03",
-      "informal_statement": "For every positive measure space `(Ω, μ)` with `Module.rank ℝ (Ω →₁[μ] ℝ) = 1` and every nonzero real Hilbert space `H`, `secondNumericalIndex (Ω →₁[μ] H) = 1`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
-      "is_main": true,
-      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl04_L1_rank_one",
-      "lean_statement_sha256": "1a007ab7c112388708d47ca30ce288cbddf6ce22354a38682f0ea9efd2f70a31",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl04_L1_rank_one_nonvacuous"
-    },
-    {
-      "claim_id": "CL-04.02",
-      "informal_statement": "For every positive measure space `(Ω, μ)` with `Module.rank ℝ (Ω →₁[μ] ℝ) ≥ 2` and every real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, `secondNumericalIndex (Ω →₁[μ] H) ≤ Real.sqrt (243 / 343)`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
-      "is_main": true,
-      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl04_L1_upper_bound",
-      "lean_statement_sha256": "e6d28c48402b269699b56ccc0be03dace4c4be162864c419d677f5e6cc382bb2",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl04_L1_upper_bound_nonvacuous"
-    },
-    {
-      "claim_id": "CL-04.05",
-      "informal_statement": "For every positive measure space `(Ω, μ)` with `Module.rank ℝ (Ω →₁[μ] ℝ) ≥ 2`, `secondNumericalIndex (Ω →₁[μ] ℂ) = Real.sqrt (243 / 343)` (regarded as a real Banach space).",
-      "fidelity": "exact",
-      "counts_as_lean": true,
-      "is_main": true,
-      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl04_complex_L1",
-      "lean_statement_sha256": "a4adbe02620cb6969f7b87438fc9f0d0baa61176900ee85d8da8b74b235d491c",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl04_complex_L1_nonvacuous"
-    },
-    {
-      "claim_id": "CL-05.02",
-      "informal_statement": "For every compact Hausdorff space `K` with at least two points (`Nontrivial K`) and every finite-dimensional real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, `secondNumericalIndex (StrongDual ℝ C(K, H)) = Real.sqrt (243 / 343)`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
-      "is_main": true,
-      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl05_dual_CKH_exact_index",
-      "lean_statement_sha256": "a857c8d34fdb3ed2d79da362440b3a3806364a65095ceea5d95ea15090c87ebb",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl05_dual_CKH_exact_index_nonvacuous"
-    },
-    {
-      "claim_id": "CL-05.01",
-      "informal_statement": "For every compact Hausdorff space `K : Type u` with at least two points (`Nontrivial K`) and every finite-dimensional real Hilbert space `H : Type v` with `Module.rank ℝ H ≥ 2`, there exist a measurable space `Ω : Type u` and a measure `μ` on `Ω` such that `StrongDual ℝ C(K, H)` is linearly isometric over `ℝ` to `Ω →₁[μ] H` and `Module.rank ℝ (Ω →₁[μ] ℝ) ≥ 2`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
-      "is_main": true,
-      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl05_dual_CKH_isometry",
-      "lean_statement_sha256": "a4c0d3644e40495952e02d55424f9f9cdcc9d98f799cc889dca74ae7da2a9c51",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl05_dual_CKH_isometry_nonvacuous"
-    },
-    {
-      "claim_id": "CL-05.03",
-      "informal_statement": "For every compact Hausdorff space `K`, every finite-dimensional real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, and every non-isolated `G_δ` point `t₀ ∈ K`, `secondNumericalIndex (StrongDual ℝ C(K, H)) = Real.sqrt (243 / 343)`, `secondNumericalIndex C(K, H) = 1 / 2`, and `3416 / 10000 < secondNumericalIndex (StrongDual ℝ C(K, H)) - secondNumericalIndex C(K, H)`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
-      "is_main": true,
-      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl05_strict_dual_separation_gDelta",
-      "lean_statement_sha256": "71aeee2820ab29366418cf0f5dfac14fb9ea57c828b8bef7a85e3edc32a9e273",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl05_strict_dual_separation_gDelta_nonvacuous"
-    },
-    {
-      "claim_id": "CL-05.04",
-      "informal_statement": "For every nonempty compact Hausdorff space `K`, every finite-dimensional real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, and every closed `F ⊆ K` with `¬ IsCStarEmbedded Fᶜ` admitting either a continuous retraction onto `F` or a contractive real-linear extension operator on `C(K, H)` fixing values on `F` and mapping every function constant (`= v`) on `F` to the constant function `v` on all of `K`, `secondNumericalIndex (StrongDual ℝ C(K, H)) = Real.sqrt (243 / 343)`, `secondNumericalIndex C(K, H) = 1 / 2`, and `3416 / 10000 < secondNumericalIndex (StrongDual ℝ C(K, H)) - secondNumericalIndex C(K, H)`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
-      "is_main": true,
-      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl05_strict_dual_separation_retraction",
-      "lean_statement_sha256": "a077f2e5b51e73d427aec5fc6b9a434cf735323e36990c41b3e6ac300760ddea",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl05_strict_dual_separation_retraction_nonvacuous"
-    },
-    {
-      "claim_id": "CL-05.05",
-      "informal_statement": "For `X = C(Set.Icc (0 : ℝ) 1, ℂ)` regarded as a real Banach space, `secondNumericalIndex (StrongDual ℝ X) = Real.sqrt (243 / 343)`, `secondNumericalIndex X = 1 / 2`, and `3416 / 10000 < secondNumericalIndex (StrongDual ℝ X) - secondNumericalIndex X`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
-      "is_main": true,
-      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl05_unit_interval_complex_separation",
-      "lean_statement_sha256": "5d964c17bb8b22265ac578e3e85b111fe0b9436e5f080371efa3e53cdba4f1ca",
-      "witness_coverage": "inapplicable",
-      "nonvacuous_witness": null
-    },
-    {
-      "claim_id": "CL-06.02",
-      "informal_statement": "For every infinite compact Hausdorff space `K` and every infinite-dimensional real inner product space `H` (`¬ FiniteDimensional ℝ H`), there exists `T : B(C(K, H))` with `v(T) = 1 / 2`, `quotientNorm T = 1`, and `‖T‖ = 1`, and `secondNumericalIndex C(K, H) ≤ 1 / 2`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
-      "is_main": true,
-      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl06_infinite_dim_upper_half",
-      "lean_statement_sha256": "b8d921c5d907ae3709c42146f06698aae8bece21a5127cb420fc34eb3f886498",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl06_infinite_dim_upper_half_nonvacuous"
-    },
-    {
-      "claim_id": "CL-06.01",
-      "informal_statement": "For every compact Hausdorff space `K`, every real inner product space `H`, and every `T : B(C(K, H))`, `v(T) = 0` holds if and only if there exist a norm-bounded map `L : K → B(H)` that is strongly continuous (`∀ y, Continuous (fun t => L t y)`) and pointwise skew-adjoint (`∀ t, IsSkewAdjoint (L t)`) such that `(T x) t = L t (x t)` for all `x` and `t`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
-      "is_main": true,
-      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl06_lie_algebra",
-      "lean_statement_sha256": "901c23b5116f9074bd15534871aacee78f9b3892d78dab148b256226e8f3adfb",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl06_lie_algebra_nonvacuous"
-    },
-    {
-      "claim_id": "CL-07.02",
-      "informal_statement": "Letting `b := 1 / (Real.sqrt (343 / 243) + Real.sqrt 2 * (Real.sqrt (343 / 243) + 1))`, we have `b ≤ secondNumericalIndex C(OnePoint ℕ, Ell2Real)` and `2335 / 10000 < b`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
-      "is_main": true,
-      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl07_c_l2_positivity",
-      "lean_statement_sha256": "cdc184c19badb8c251022c5f99e8ef083d216a461fa6f20d65e581569668a930",
-      "witness_coverage": "inapplicable",
-      "nonvacuous_witness": null
-    },
-    {
-      "claim_id": "CL-07.01",
-      "informal_statement": "For every compact Hausdorff space `K`, every infinite-dimensional real inner product space `H` (`¬ FiniteDimensional ℝ H`), and every non-isolated `G_δ` point `t₀ ∈ K`, there exists `T : B(C(K, H))` with `v(T) = 1` and `Real.sqrt 2762 / 25 ≤ quotientNorm T`, together with `secondNumericalIndex C(K, H) ≤ 25 / Real.sqrt 2762`, `25 / Real.sqrt 2762 < 4757 / 10000`, and `25 / Real.sqrt 2762 < 1 / 2`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
-      "is_main": true,
-      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl07_strict_breach",
-      "lean_statement_sha256": "efd110b033a44c8bfaec2a3655c2f7d4c720f74d268f81ff600f839607cdb14b",
-      "witness_coverage": "required",
-      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl07_strict_breach_nonvacuous"
-    },
-    {
-      "claim_id": "CL-02.02",
       "informal_statement": "For every nonempty compact Hausdorff space `K` and every nonzero finite-dimensional real Hilbert space `H`, `1 / 2 ≤ secondNumericalIndex C(K, H)`.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
-      "is_main": true,
       "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.continuousMap_secondNumericalIndex_ge_half",
       "lean_statement_sha256": "2374e4ba5ad55f42c9fb9fb6a7e92b8df5a04b74148b3d26aebcdb41777f5e7d",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "The lower bound is inclusive. Nonempty K permits a singleton, and nontrivial finite-dimensional H permits dimension one. The estimate applies to the full space of continuous maps.",
       "witness_coverage": "required",
       "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.continuousMap_secondNumericalIndex_ge_half_nonvacuous"
     },
     {
-      "claim_id": "CL-03.06",
-      "informal_statement": "In every compact Hausdorff `F`-space `X`, every `G_δ` singleton `{t₀}` is open.",
+      "id": "CL-02.09",
+      "claim_id": "CL-02.09",
+      "is_main": true,
+      "informal_statement": "For every nonempty compact Hausdorff extremally disconnected space `K` and every finite-dimensional real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, there exists a continuous real-linear contractive projection `P : B(C(K, H)) → B(C(K, H))` (`‖P T‖ ≤ ‖T‖`, `v(P T) = 0`, `v(S) = 0 → P S = S`) satisfying `‖T - P T‖ ≤ Real.sqrt (343 / 243) * v(T)`, and whenever `Nontrivial K`, `secondNumericalIndex C(K, H) = Real.sqrt (243 / 343)`.",
+      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl02_extremally_disconnected",
+      "lean_statement_sha256": "1c278fe27459279ff87bc1f42e44e9fd23b7bb3519a1e8537fce43a9c496538e",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
-      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.isFSpace_no_nonIsolated_gDelta",
-      "lean_statement_sha256": "ee37e51a13874696aef74422ebb5b15a8c09bd04b2b752db403f5cf30123c0a9",
+      "justification": "For extremally disconnected nonempty K and finite-dimensional H of rank at least two, the projection, fixation and residual hold even on a singleton. Nontrivial K occurs inside the implication giving equality of the index.",
       "witness_coverage": "required",
-      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.isFSpace_no_nonIsolated_gDelta_nonvacuous"
+      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl02_extremally_disconnected_nonvacuous"
     },
     {
-      "claim_id": "CL-03.05",
-      "informal_statement": "For any topological space `X`, if every cozero set has open closure (`IsBasicallyDisconnected X`), then any two disjoint cozero sets have disjoint closures (`IsFSpace X`), which coincides with the standard Gillman–Jerison `F`-space condition on compact Hausdorff spaces.",
+      "id": "CL-02.10",
+      "claim_id": "CL-02.10",
+      "is_main": true,
+      "informal_statement": "For every σ-finite measure space `(Ω, μ)` with `Module.rank ℝ (Lp ℝ ⊤ μ) ≥ 2` and every finite-dimensional real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, on `X = Lp H ⊤ μ`: (i) there exists a continuous real-linear contractive projection `P : B(X) → B(X)` (`‖P T‖ ≤ ‖T‖`, `v(P T) = 0`, `v(S) = 0 → P S = S`) satisfying `‖T - P T‖ ≤ Real.sqrt (343 / 243) * v(T)`; (ii) `secondNumericalIndex X = Real.sqrt (243 / 343)`; and (iii) `v(S) = 0 ↔ IsLinftySkewMultiplier μ S` for every `S : B(X)`.",
+      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl02_Linfty_sigmaFinite",
+      "lean_statement_sha256": "292ee7196dcaf0809a8cb5e09117be3c8f934b3ebc711c3011ad2c3fdedee530",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
+      "justification": "The σ-finiteness and both real rank bounds appear with finite-dimensional H. Lean gives the contractive projection with fixation and residual, the index equality and the iff for every S. IsLinftySkewMultiplier requires a strongly measurable operator field bounded and skew everywhere, with almost everywhere action for each input.",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl02_Linfty_sigmaFinite_nonvacuous"
+    },
+    {
+      "id": "CL-02.11",
+      "claim_id": "CL-02.11",
+      "is_main": true,
+      "informal_statement": "For every σ-finite measure space `(Ω, μ)` with `Module.rank ℝ (Lp ℝ ⊤ μ) ≥ 2`, `secondNumericalIndex (Lp ℂ ⊤ μ) = Real.sqrt (243 / 343)` (with `Lp ℂ ⊤ μ` regarded as a real Banach space).",
+      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl02_complex_Linfty",
+      "lean_statement_sha256": "823b8352f8cc6d7ea5c572cd20a091d68598a87914f2022066feac38bb62c234",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "The scalar L∞ rank and σ-finiteness hypotheses remain. The proof uses real independence of 1 and i and the real numerical index on complex-valued L∞.",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl02_complex_Linfty_nonvacuous"
+    },
+    {
+      "id": "CL-03.12",
+      "claim_id": "CL-03.12",
+      "is_main": true,
+      "informal_statement": "For every nonempty compact Hausdorff space `K`, every finite-dimensional real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, and every closed `F ⊆ K` such that `Fᶜ` is not `C*`-embedded in `K` (`¬ IsCStarEmbedded Fᶜ`), if either there is a continuous retraction `r : C(K, K)` into `F` (`∀ t, r t ∈ F` and `∀ t ∈ F, r t = t`) or a contractive real-linear operator `E : B(C(K, H))` (`‖E‖ ≤ 1`) fixing values on `F` (`∀ x t, t ∈ F → E x t = x t`) and mapping every function constant (`= v`) on `F` to the constant function `v` on all of `K`, then there exists `T : B(C(K, H))` with `v(T) = 1` and `quotientNorm T = 2`, and `secondNumericalIndex C(K, H) = 1 / 2`.",
+      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl03_retraction_criterion",
+      "lean_statement_sha256": "2e51e68e83fe768a006358ae8a363643c669a01043757464d42f11fca576170a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "For closed F with nonextendible complement, the first branch places a continuous self-map in F and fixes F. The second enforces norm at most one, agreement on F and global preservation of each constant trace. Either branch gives one T with both equalities and the index 1/2 under the stated space hypotheses.",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl03_retraction_criterion_nonvacuous"
+    },
+    {
+      "id": "CL-03.13",
+      "claim_id": "CL-03.13",
+      "is_main": true,
+      "informal_statement": "For every compact Hausdorff space `K`, every finite-dimensional real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, and every non-isolated `G_δ` point `t₀ ∈ K` (`IsGδ {t₀}` and `¬ IsOpen {t₀}`), `{t₀}ᶜ` is not `C*`-embedded in `K` and `secondNumericalIndex C(K, H) = 1 / 2`.",
+      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.nonIsolated_gDelta_gives_half",
+      "lean_statement_sha256": "178e9018bb8f3aba5325a81a96d582b8af9ba27e9927626d1c65ef318bd49c47",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "The point hypothesis is exactly a Gδ singleton that is not open. The result conjoins failure of extension of bounded continuous real functions on its complement with equality of the index to 1/2 for the specified finite-dimensional fibres.",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.nonIsolated_gDelta_gives_half_nonvacuous"
+    },
+    {
+      "id": "CL-03.14",
+      "claim_id": "CL-03.14",
+      "is_main": true,
+      "informal_statement": "For every uncountable type `ι` and every finite-dimensional real Hilbert space `H` with `Module.rank ℝ H ≥ 2`: no singleton in `ι → Set.Icc (0 : ℝ) 1` is `G_δ` and `secondNumericalIndex C(ι → Set.Icc (0 : ℝ) 1, H) = 1 / 2`; no singleton in `ι → Bool` is `G_δ` and `secondNumericalIndex C(ι → Bool, H) = 1 / 2`; and for every discrete topology on `ι`, every `G_δ` singleton in `OnePoint ι` is open and `secondNumericalIndex C(OnePoint ι, H) = 1 / 2`.",
+      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl03_zfc_witnesses_cubes_onePoint",
+      "lean_statement_sha256": "cd29f44b45e0cce80fee594e31e5e658f7ba598c9e98d509c94d708d70715cdf",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "The two product spaces use the closed real interval and discrete Bool. Each has no Gδ singleton and has index 1/2 for the indicated fibres. For every discrete topology on the uncountable index set, the last conjunct gives openness of Gδ singletons in OnePoint and the same index.",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl03_zfc_witnesses_cubes_onePoint_nonvacuous"
+    },
+    {
+      "id": "CL-03.15",
+      "claim_id": "CL-03.15",
+      "is_main": true,
+      "informal_statement": "For every finite-dimensional real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, there exists a continuous surjection `q : C(StoneCech ℕ, OnePoint ℕ)`, `secondNumericalIndex C(StoneCech ℕ, H) = Real.sqrt (243 / 343)`, and `1 / 2 < Real.sqrt (243 / 343)`.",
+      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl03_stoneCech_nat_contrast",
+      "lean_statement_sha256": "889bcc5a0a2693ce0ee4180b65d9bdf4a641e8ec238f47ccbe7559146ab4e145",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "The continuous map onto OnePoint ℕ has explicit surjectivity. The equality is for functions on StoneCech ℕ, and the strict comparison with 1/2 is included for the stated finite-dimensional H.",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl03_stoneCech_nat_contrast_nonvacuous"
+    },
+    {
+      "id": "CL-03.16",
+      "claim_id": "CL-03.16",
+      "is_main": true,
+      "informal_statement": "For any topological space `X`, if every cozero set has open closure (`IsBasicallyDisconnected X`), then any two disjoint cozero sets have disjoint closures (`IsFSpace X`), which coincides with the standard Gillman–Jerison `F`-space condition on compact Hausdorff spaces.",
       "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.isFSpace_of_isBasicallyDisconnected",
       "lean_statement_sha256": "024a67dfa39e8bd99dd52169888e3bef1285ca5bdfbb43291e92c6c4fdd6f52e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "On arbitrary X the implication concerns disjoint positive loci of continuous real functions and their closures. These loci exhaust cozero sets by taking absolute values. In compact Hausdorff spaces normality separates disjoint closures by a continuous function, explaining the terminology in the source.",
       "witness_coverage": "required",
       "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.isFSpace_of_isBasicallyDisconnected_nonvacuous"
     },
     {
-      "claim_id": "CL-03.02",
-      "informal_statement": "For every compact Hausdorff space `K`, every finite-dimensional real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, and every non-isolated `G_δ` point `t₀ ∈ K` (`IsGδ {t₀}` and `¬ IsOpen {t₀}`), `{t₀}ᶜ` is not `C*`-embedded in `K` and `secondNumericalIndex C(K, H) = 1 / 2`.",
+      "id": "CL-03.17",
+      "claim_id": "CL-03.17",
+      "is_main": true,
+      "informal_statement": "In every compact Hausdorff `F`-space `X`, every `G_δ` singleton `{t₀}` is open.",
+      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.isFSpace_no_nonIsolated_gDelta",
+      "lean_statement_sha256": "ee37e51a13874696aef74422ebb5b15a8c09bd04b2b752db403f5cf30123c0a9",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.nonIsolated_gDelta_gives_half",
-      "lean_statement_sha256": "178e9018bb8f3aba5325a81a96d582b8af9ba27e9927626d1c65ef318bd49c47",
+      "justification": "The disjoint-closure hypothesis on compact Hausdorff X yields openness for every singleton satisfying IsGδ. No dimension or metrizability hypothesis enters.",
       "witness_coverage": "required",
-      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.nonIsolated_gDelta_gives_half_nonvacuous"
+      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.isFSpace_no_nonIsolated_gDelta_nonvacuous"
+    },
+    {
+      "id": "CL-03.18",
+      "claim_id": "CL-03.18",
+      "is_main": true,
+      "informal_statement": "For every uncountable type `D` and every finite-dimensional real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, `K = StoneCech (OnePointLindelofization D)` is basically disconnected, is an `F`-space, has every `G_δ` singleton open, has `{stoneCechUnit none}ᶜ` not `C*`-embedded in `K`, and satisfies `secondNumericalIndex C(K, H) = 1 / 2`.",
+      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl03_basically_disconnected_witness",
+      "lean_statement_sha256": "99714dfb688a12c96569504940bcf1d76180734afa7e5ab267eccaeb9d768ddc",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "The topology at none uses countable complements. For uncountable D the theorem gives basic disconnectedness, the disjoint-closure property, openness of every Gδ singleton, failure of C* embedding at the complement of the image of none, and index 1/2 for the stated H.",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl03_basically_disconnected_witness_nonvacuous"
+    },
+    {
+      "id": "CL-04.19",
+      "claim_id": "CL-04.19",
+      "is_main": true,
+      "informal_statement": "For every positive measure space `(Ω, μ)` (not assumed σ-finite) and every separable real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, on `X = Ω →₁[μ] H`, there exist a maximal essentially disjoint family `ℱ` of finite-positive-measure measurable sets (`IsMaxEssDisjFamily μ ℱ`) and a continuous real-linear contractive idempotent projection `P : B(X) → B(X)` (`‖P U‖ ≤ ‖U‖`, `IsLocalSkewMultiplier μ ℱ (P U)`, `v(P U) = 0`, `P (P U) = P U`) satisfying `‖U - P U‖ ≤ Real.sqrt (343 / 243) * v(U)`, and for every `S : B(X)`, `v(S) = 0 ↔ IsLocalSkewMultiplier μ ℱ S`.",
+      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl04_L1_projection_and_residual",
+      "lean_statement_sha256": "f0b67ab8756e53d4dd8343dbd1c5eb569bf7e7a9394c85a694adc0c46c4bdbb6",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "One maximal essentially disjoint family and one continuous linear P work for every operator. The proof treats finite and separable infinite dimension without σ-finiteness or a scalar rank bound. It gives contraction, local skew action, zero radius, idempotence, the residual and the iff for that family. The residual forces P to fix Z. Maximality supplies measurability for both indicator identities.",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl04_L1_projection_and_residual_nonvacuous"
+    },
+    {
+      "id": "CL-04.20",
+      "claim_id": "CL-04.20",
+      "is_main": true,
+      "informal_statement": "For every positive measure space `(Ω, μ)` with `Module.rank ℝ (Ω →₁[μ] ℝ) ≥ 2` and every real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, `secondNumericalIndex (Ω →₁[μ] H) ≤ Real.sqrt (243 / 343)`.",
+      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl04_L1_upper_bound",
+      "lean_statement_sha256": "e6d28c48402b269699b56ccc0be03dace4c4be162864c419d677f5e6cc382bb2",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Both real ranks are at least two. The argument extracts disjoint sets of finite positive measure and yields the upper bound for arbitrary complete Hilbert fibres of that rank. Neither separability nor σ-finiteness is assumed.",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl04_L1_upper_bound_nonvacuous"
+    },
+    {
+      "id": "CL-04.21",
+      "claim_id": "CL-04.21",
+      "is_main": true,
+      "informal_statement": "For every positive measure space `(Ω, μ)` with `Module.rank ℝ (Ω →₁[μ] ℝ) = 1` and every nonzero real Hilbert space `H`, `secondNumericalIndex (Ω →₁[μ] H) = 1`.",
+      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl04_L1_rank_one",
+      "lean_statement_sha256": "1a007ab7c112388708d47ca30ce288cbddf6ce22354a38682f0ea9efd2f70a31",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Exactly scalar rank one and nontrivial H suffice. A normalized indicator identifies the vector L₁ space isometrically with H, giving index one even for nonseparable H.",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl04_L1_rank_one_nonvacuous"
+    },
+    {
+      "id": "CL-04.22",
+      "claim_id": "CL-04.22",
+      "is_main": true,
+      "informal_statement": "For every positive measure space `(Ω, μ)` with `Module.rank ℝ (Ω →₁[μ] ℝ) ≥ 2` and every separable real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, `secondNumericalIndex (Ω →₁[μ] H) = Real.sqrt (243 / 343)`.",
+      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl04_L1_exact_index",
+      "lean_statement_sha256": "25a958ed002300eceb49f0fe58b3938abf273bd4303598711f4546f8d4f9f3d2",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "The two rank bounds and separability of H are explicit. The projection residual yields the lower bound and the arbitrary-measure upper bound gives equality, with no σ-finiteness requirement.",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl04_L1_exact_index_nonvacuous"
+    },
+    {
+      "id": "CL-04.23",
+      "claim_id": "CL-04.23",
+      "is_main": true,
+      "informal_statement": "For every positive measure space `(Ω, μ)` with `Module.rank ℝ (Ω →₁[μ] ℝ) ≥ 2`, `secondNumericalIndex (Ω →₁[μ] ℂ) = Real.sqrt (243 / 343)` (regarded as a real Banach space).",
+      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl04_complex_L1",
+      "lean_statement_sha256": "a4adbe02620cb6969f7b87438fc9f0d0baa61176900ee85d8da8b74b235d491c",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "The scalar rank bound is the only extra measure condition. The proof applies the separable result to ℂ with its real inner product, establishing the real index on complex-valued L₁.",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl04_complex_L1_nonvacuous"
+    },
+    {
+      "id": "CL-05.24",
+      "claim_id": "CL-05.24",
+      "is_main": true,
+      "informal_statement": "For every compact Hausdorff space `K : Type u` with at least two points (`Nontrivial K`) and every finite-dimensional real Hilbert space `H : Type v` with `Module.rank ℝ H ≥ 2`, there exist a measurable space `Ω : Type u` and a measure `μ` on `Ω` such that `StrongDual ℝ C(K, H)` is linearly isometric over `ℝ` to `Ω →₁[μ] H` and `Module.rank ℝ (Ω →₁[μ] ℝ) ≥ 2`.",
+      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl05_dual_CKH_isometry",
+      "lean_statement_sha256": "a4c0d3644e40495952e02d55424f9f9cdcc9d98f799cc889dca74ae7da2a9c51",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "For the specified K and H in independent universes, the witness Ω lies in the universe of K. A real linear isometric equivalence onto Bochner L₁ and the scalar rank bound use the same measure. The proof supplies md_sumMeasure on a disjoint union.",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl05_dual_CKH_isometry_nonvacuous"
+    },
+    {
+      "id": "CL-05.25",
+      "claim_id": "CL-05.25",
+      "is_main": true,
+      "informal_statement": "For every compact Hausdorff space `K` with at least two points (`Nontrivial K`) and every finite-dimensional real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, `secondNumericalIndex (StrongDual ℝ C(K, H)) = Real.sqrt (243 / 343)`.",
+      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl05_dual_CKH_exact_index",
+      "lean_statement_sha256": "a857c8d34fdb3ed2d79da362440b3a3806364a65095ceea5d95ea15090c87ebb",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "The index is taken on the operator-norm real continuous dual itself. The isometric equivalence transfers the exact L₁ value under the same compactness, cardinality and finite fibre hypotheses.",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl05_dual_CKH_exact_index_nonvacuous"
+    },
+    {
+      "id": "CL-05.26",
+      "claim_id": "CL-05.26",
+      "is_main": true,
+      "informal_statement": "For every compact Hausdorff space `K`, every finite-dimensional real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, and every non-isolated `G_δ` point `t₀ ∈ K`, `secondNumericalIndex (StrongDual ℝ C(K, H)) = Real.sqrt (243 / 343)`, `secondNumericalIndex C(K, H) = 1 / 2`, and `3416 / 10000 < secondNumericalIndex (StrongDual ℝ C(K, H)) - secondNumericalIndex C(K, H)`.",
+      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl05_strict_dual_separation_gDelta",
+      "lean_statement_sha256": "71aeee2820ab29366418cf0f5dfac14fb9ea57c828b8bef7a85e3edc32a9e273",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "A non-open Gδ singleton forces K to have at least two points. Lean gives both index equalities and subtracts the primal index from the dual index with the strict lower bound 3416/10000.",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl05_strict_dual_separation_gDelta_nonvacuous"
+    },
+    {
+      "id": "CL-05.27",
+      "claim_id": "CL-05.27",
+      "is_main": true,
+      "informal_statement": "For every nonempty compact Hausdorff space `K`, every finite-dimensional real Hilbert space `H` with `Module.rank ℝ H ≥ 2`, and every closed `F ⊆ K` with `¬ IsCStarEmbedded Fᶜ` admitting either a continuous retraction onto `F` or a contractive real-linear extension operator on `C(K, H)` fixing values on `F` and mapping every function constant (`= v`) on `F` to the constant function `v` on all of `K`, `secondNumericalIndex (StrongDual ℝ C(K, H)) = Real.sqrt (243 / 343)`, `secondNumericalIndex C(K, H) = 1 / 2`, and `3416 / 10000 < secondNumericalIndex (StrongDual ℝ C(K, H)) - secondNumericalIndex C(K, H)`.",
+      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl05_strict_dual_separation_retraction",
+      "lean_statement_sha256": "a077f2e5b51e73d427aec5fc6b9a434cf735323e36990c41b3e6ac300760ddea",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "The closed-set, failed extension and alternative retraction or operator hypotheses agree with the criterion, including preservation of constant traces. They imply nontriviality of K. The result gives the two index values and the strict dual minus primal gap.",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl05_strict_dual_separation_retraction_nonvacuous"
+    },
+    {
+      "id": "CL-05.28",
+      "claim_id": "CL-05.28",
+      "is_main": true,
+      "informal_statement": "For `X = C(Set.Icc (0 : ℝ) 1, ℂ)` regarded as a real Banach space, `secondNumericalIndex (StrongDual ℝ X) = Real.sqrt (243 / 343)`, `secondNumericalIndex X = 1 / 2`, and `3416 / 10000 < secondNumericalIndex (StrongDual ℝ X) - secondNumericalIndex X`.",
+      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl05_unit_interval_complex_separation",
+      "lean_statement_sha256": "5d964c17bb8b22265ac578e3e85b111fe0b9436e5f080371efa3e53cdba4f1ca",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "The Lean type specifies Set.Icc (0 : ℝ) 1. The proof uses the non-isolated endpoint zero and ℂ as a real Hilbert space. Both indices and the strict inequality for their difference appear in this closed statement.",
+      "witness_coverage": "inapplicable"
+    },
+    {
+      "id": "CL-06.29",
+      "claim_id": "CL-06.29",
+      "is_main": true,
+      "informal_statement": "For every compact Hausdorff space `K`, every real inner product space `H`, and every `T : B(C(K, H))`, `v(T) = 0` holds if and only if there exist a norm-bounded map `L : K → B(H)` that is strongly continuous (`∀ y, Continuous (fun t => L t y)`) and pointwise skew-adjoint (`∀ t, IsSkewAdjoint (L t)`) such that `(T x) t = L t (x t)` for all `x` and `t`.",
+      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl06_lie_algebra",
+      "lean_statement_sha256": "901c23b5116f9074bd15534871aacee78f9b3892d78dab148b256226e8f3adfb",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "For each bounded real operator, the iff requires a single uniformly bounded field, continuity on each fixed vector, pointwise skew symmetry and the action formula for all functions at all points. K may be empty and H may be incomplete or zero.",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl06_lie_algebra_nonvacuous"
+    },
+    {
+      "id": "CL-06.30",
+      "claim_id": "CL-06.30",
+      "is_main": true,
+      "informal_statement": "For every infinite compact Hausdorff space `K` and every infinite-dimensional real inner product space `H` (`¬ FiniteDimensional ℝ H`), there exists `T : B(C(K, H))` with `v(T) = 1 / 2`, `quotientNorm T = 1`, and `‖T‖ = 1`, and `secondNumericalIndex C(K, H) ≤ 1 / 2`.",
+      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl06_infinite_dim_upper_half",
+      "lean_statement_sha256": "b8d921c5d907ae3709c42146f06698aae8bece21a5127cb420fc34eb3f886498",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "The hypotheses are infinite compact Hausdorff K and failure of finite dimensionality of the real inner product space H. The same operator has radius 1/2, distance one and norm one. The index bound is explicit and H need not be complete.",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl06_infinite_dim_upper_half_nonvacuous"
+    },
+    {
+      "id": "CL-07.31",
+      "claim_id": "CL-07.31",
+      "is_main": true,
+      "informal_statement": "For every compact Hausdorff space `K`, every infinite-dimensional real inner product space `H` (`¬ FiniteDimensional ℝ H`), and every non-isolated `G_δ` point `t₀ ∈ K`, there exists `T : B(C(K, H))` with `v(T) = 1` and `Real.sqrt 2762 / 25 ≤ quotientNorm T`, together with `secondNumericalIndex C(K, H) ≤ 25 / Real.sqrt 2762`, `25 / Real.sqrt 2762 < 4757 / 10000`, and `25 / Real.sqrt 2762 < 1 / 2`.",
+      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl07_strict_breach",
+      "lean_statement_sha256": "efd110b033a44c8bfaec2a3655c2f7d4c720f74d268f81ff600f839607cdb14b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "For a non-open Gδ singleton and infinite-dimensional real inner product H, the witness combines radius one with distance at least √2762/25. The index upper bound and strict comparisons of 25/√2762 with both rational thresholds are explicit. Completeness is absent.",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SecondNumericalIndexHilbertFunctionSpaces.cl07_strict_breach_nonvacuous"
+    },
+    {
+      "id": "CL-07.32",
+      "claim_id": "CL-07.32",
+      "is_main": true,
+      "informal_statement": "Letting `b := 1 / (Real.sqrt (343 / 243) + Real.sqrt 2 * (Real.sqrt (343 / 243) + 1))`, we have `b ≤ secondNumericalIndex C(OnePoint ℕ, Ell2Real)` and `2335 / 10000 < b`.",
+      "lean_theorem": "SecondNumericalIndexHilbertFunctionSpaces.cl07_c_l2_positivity",
+      "lean_statement_sha256": "cdc184c19badb8c251022c5f99e8ef083d216a461fa6f20d65e581569668a930",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "OnePoint ℕ has cofinite neighborhoods at infinity, and Ell2Real is real lp of exponent two. Continuity there gives exactly convergence. The displayed reciprocal bounds the index from below and itself strictly exceeds 2335/10000.",
+      "witness_coverage": "inapplicable"
     }
   ],
   "footgun_signoffs": [
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl01_c0",
       "kind": "division_operator",
-      "justification": "All divisions are in ℝ. The full set of denominators is {243, 343}, so each divisor is strictly positive and no truncation occurs."
+      "justification": "The real residual coefficient uses 343/243 and the index uses 243/343. Both denominators are positive."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl01_c0",
       "kind": "junk_value_api",
-      "justification": "Every radicand in {343 / 243, 243 / 343} is positive by positivity of its integer factors and divisors. Real.sqrt therefore gives the positive root throughout."
+      "justification": "The two square roots have strictly positive real inputs 343/243 and 243/343. Their product is one, as required for the residual and index constants."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl01_ell1",
       "kind": "division_operator",
-      "justification": "All divisions are in ℝ. The full set of denominators is {243, 343}, so each divisor is strictly positive and no truncation occurs."
+      "justification": "The real residual coefficient uses 343/243 and the index uses 243/343. Both denominators are positive."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl01_ell1",
       "kind": "junk_value_api",
-      "justification": "Every radicand in {343 / 243, 243 / 343} is positive by positivity of its integer factors and divisors. Real.sqrt therefore gives the positive root throughout."
+      "justification": "The two square roots have strictly positive real inputs 343/243 and 243/343. Their product is one, as required for the residual and index constants."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl01_ellInf",
       "kind": "division_operator",
-      "justification": "All divisions are in ℝ. The full set of denominators is {243, 343}, so each divisor is strictly positive and no truncation occurs."
+      "justification": "The real residual coefficient uses 343/243 and the index uses 243/343. Both denominators are positive."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl01_ellInf",
       "kind": "junk_value_api",
-      "justification": "Every radicand in {343 / 243, 243 / 343} is positive by positivity of its integer factors and divisors. Real.sqrt therefore gives the positive root throughout."
+      "justification": "The two square roots have strictly positive real inputs 343/243 and 243/343. Their product is one, as required for the residual and index constants."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl01_finite_K",
       "kind": "division_operator",
-      "justification": "All divisions are in ℝ. The full set of denominators is {343}, so each divisor is strictly positive and no truncation occurs."
+      "justification": "The fraction 243/343 inside the index constant uses real division and has positive denominator 343."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl01_finite_K",
       "kind": "junk_value_api",
-      "justification": "Every radicand in {243 / 343} is positive by positivity of its integer factors and divisors. Real.sqrt therefore gives the positive root throughout."
+      "justification": "The index constant uses the nonnegative real square root of 243/343, a strictly positive rational. The negative-input convention never applies."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl01_stoneCech",
       "kind": "division_operator",
-      "justification": "All divisions are in ℝ. The full set of denominators is {343}, so each divisor is strictly positive and no truncation occurs."
+      "justification": "The fraction 243/343 inside the index constant uses real division and has positive denominator 343."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl01_stoneCech",
       "kind": "junk_value_api",
-      "justification": "Every radicand in {243 / 343} is positive by positivity of its integer factors and divisors. Real.sqrt therefore gives the positive root throughout."
+      "justification": "The index constant uses the nonnegative real square root of 243/343, a strictly positive rational. The negative-input convention never applies."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl02_Linfty_sigmaFinite",
       "kind": "division_operator",
-      "justification": "All divisions are in ℝ. The full set of denominators is {243, 343}, so each divisor is strictly positive and no truncation occurs."
+      "justification": "The real residual coefficient uses 343/243 and the index uses 243/343. Both denominators are positive."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl02_Linfty_sigmaFinite",
       "kind": "junk_value_api",
-      "justification": "Every radicand in {343 / 243, 243 / 343} is positive by positivity of its integer factors and divisors. Real.sqrt therefore gives the positive root throughout."
+      "justification": "The two square roots have strictly positive real inputs 343/243 and 243/343. Their product is one, as required for the residual and index constants."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl02_complex_Linfty",
       "kind": "division_operator",
-      "justification": "All divisions are in ℝ. The full set of denominators is {343}, so each divisor is strictly positive and no truncation occurs."
+      "justification": "The fraction 243/343 inside the index constant uses real division and has positive denominator 343."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl02_complex_Linfty",
       "kind": "junk_value_api",
-      "justification": "Every radicand in {243 / 343} is positive by positivity of its integer factors and divisors. Real.sqrt therefore gives the positive root throughout."
+      "justification": "The index constant uses the nonnegative real square root of 243/343, a strictly positive rational. The negative-input convention never applies."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl02_extremally_disconnected",
       "kind": "division_operator",
-      "justification": "All divisions are in ℝ. The full set of denominators is {243, 343}, so each divisor is strictly positive and no truncation occurs."
+      "justification": "The real residual coefficient uses 343/243 and the index uses 243/343. Both denominators are positive."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl02_extremally_disconnected",
       "kind": "junk_value_api",
-      "justification": "Every radicand in {343 / 243, 243 / 343} is positive by positivity of its integer factors and divisors. Real.sqrt therefore gives the positive root throughout."
+      "justification": "The two square roots have strictly positive real inputs 343/243 and 243/343. Their product is one, as required for the residual and index constants."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl02_universal_upper",
       "kind": "division_operator",
-      "justification": "All divisions are in ℝ. The full set of denominators is {343}, so each divisor is strictly positive and no truncation occurs."
+      "justification": "The fraction 243/343 inside the index constant uses real division and has positive denominator 343."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl02_universal_upper",
       "kind": "junk_value_api",
-      "justification": "Every radicand in {243 / 343} is positive by positivity of its integer factors and divisors. Real.sqrt therefore gives the positive root throughout."
+      "justification": "The index constant uses the nonnegative real square root of 243/343, a strictly positive rational. The negative-input convention never applies."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl03_basically_disconnected_witness",
       "kind": "division_operator",
-      "justification": "All divisions are in ℝ. The full set of denominators is {2}, so each divisor is strictly positive and no truncation occurs."
+      "justification": "Every occurrence of 1/2 in the statement uses real division by the positive constant 2."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl03_retraction_criterion",
       "kind": "division_operator",
-      "justification": "All divisions are in ℝ. The full set of denominators is {2}, so each divisor is strictly positive and no truncation occurs."
+      "justification": "Every occurrence of 1/2 in the statement uses real division by the positive constant 2."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl03_stoneCech_nat_contrast",
       "kind": "division_operator",
-      "justification": "All divisions are in ℝ. The full set of denominators is {2, 343}, so each divisor is strictly positive and no truncation occurs."
+      "justification": "The index and its strict comparison use the real fractions 243/343 and 1/2, with positive denominators 343 and 2."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl03_stoneCech_nat_contrast",
       "kind": "junk_value_api",
-      "justification": "Every radicand in {243 / 343} is positive by positivity of its integer factors and divisors. Real.sqrt therefore gives the positive root throughout."
+      "justification": "The index constant uses the nonnegative real square root of 243/343, a strictly positive rational. The negative-input convention never applies."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl03_zfc_witnesses_cubes_onePoint",
       "kind": "division_operator",
-      "justification": "All divisions are in ℝ. The full set of denominators is {2}, so each divisor is strictly positive and no truncation occurs."
+      "justification": "Every occurrence of 1/2 in the statement uses real division by the positive constant 2."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl04_L1_exact_index",
       "kind": "division_operator",
-      "justification": "All divisions are in ℝ. The full set of denominators is {343}, so each divisor is strictly positive and no truncation occurs."
+      "justification": "The fraction 243/343 inside the index constant uses real division and has positive denominator 343."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl04_L1_exact_index",
       "kind": "junk_value_api",
-      "justification": "Every radicand in {243 / 343} is positive by positivity of its integer factors and divisors. Real.sqrt therefore gives the positive root throughout."
+      "justification": "The index constant uses the nonnegative real square root of 243/343, a strictly positive rational. The negative-input convention never applies."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl04_L1_projection_and_residual",
       "kind": "division_operator",
-      "justification": "All divisions are in ℝ. The full set of denominators is {243}, so each divisor is strictly positive and no truncation occurs."
+      "justification": "The factor in the residual estimate contains the real quotient 343/243 with strictly positive denominator 243."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl04_L1_projection_and_residual",
       "kind": "junk_value_api",
-      "justification": "Every radicand in {343 / 243} is positive by positivity of its integer factors and divisors. Real.sqrt therefore gives the positive root throughout."
+      "justification": "The real radicand 343/243 is strictly positive, so its square root is the positive reciprocal of the sharp index constant."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl04_L1_upper_bound",
       "kind": "division_operator",
-      "justification": "All divisions are in ℝ. The full set of denominators is {343}, so each divisor is strictly positive and no truncation occurs."
+      "justification": "The fraction 243/343 inside the index constant uses real division and has positive denominator 343."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl04_L1_upper_bound",
       "kind": "junk_value_api",
-      "justification": "Every radicand in {243 / 343} is positive by positivity of its integer factors and divisors. Real.sqrt therefore gives the positive root throughout."
+      "justification": "The index constant uses the nonnegative real square root of 243/343, a strictly positive rational. The negative-input convention never applies."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl04_complex_L1",
       "kind": "division_operator",
-      "justification": "All divisions are in ℝ. The full set of denominators is {343}, so each divisor is strictly positive and no truncation occurs."
+      "justification": "The fraction 243/343 inside the index constant uses real division and has positive denominator 343."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl04_complex_L1",
       "kind": "junk_value_api",
-      "justification": "Every radicand in {243 / 343} is positive by positivity of its integer factors and divisors. Real.sqrt therefore gives the positive root throughout."
+      "justification": "The index constant uses the nonnegative real square root of 243/343, a strictly positive rational. The negative-input convention never applies."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl05_dual_CKH_exact_index",
       "kind": "division_operator",
-      "justification": "All divisions are in ℝ. The full set of denominators is {343}, so each divisor is strictly positive and no truncation occurs."
+      "justification": "The fraction 243/343 inside the index constant uses real division and has positive denominator 343."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl05_dual_CKH_exact_index",
       "kind": "junk_value_api",
-      "justification": "Every radicand in {243 / 343} is positive by positivity of its integer factors and divisors. Real.sqrt therefore gives the positive root throughout."
+      "justification": "The index constant uses the nonnegative real square root of 243/343, a strictly positive rational. The negative-input convention never applies."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl05_strict_dual_separation_gDelta",
       "kind": "division_operator",
-      "justification": "All divisions are in ℝ. The full set of denominators is {2, 343, 10000}, so each divisor is strictly positive and no truncation occurs."
+      "justification": "The real fractions for the dual index, primal index and gap threshold have positive denominators 343, 2 and 10000 respectively."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl05_strict_dual_separation_gDelta",
       "kind": "junk_value_api",
-      "justification": "Every radicand in {243 / 343} is positive by positivity of its integer factors and divisors. Real.sqrt therefore gives the positive root throughout."
+      "justification": "The index constant uses the nonnegative real square root of 243/343, a strictly positive rational. The negative-input convention never applies."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl05_strict_dual_separation_retraction",
       "kind": "division_operator",
-      "justification": "All divisions are in ℝ. The full set of denominators is {2, 343, 10000}, so each divisor is strictly positive and no truncation occurs."
+      "justification": "The real fractions for the dual index, primal index and gap threshold have positive denominators 343, 2 and 10000 respectively."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl05_strict_dual_separation_retraction",
       "kind": "junk_value_api",
-      "justification": "Every radicand in {243 / 343} is positive by positivity of its integer factors and divisors. Real.sqrt therefore gives the positive root throughout."
+      "justification": "The index constant uses the nonnegative real square root of 243/343, a strictly positive rational. The negative-input convention never applies."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl05_unit_interval_complex_separation",
       "kind": "division_operator",
-      "justification": "All divisions are in ℝ. The full set of denominators is {2, 343, 10000}, so each divisor is strictly positive and no truncation occurs."
+      "justification": "The real fractions for the dual index, primal index and gap threshold have positive denominators 343, 2 and 10000 respectively."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl05_unit_interval_complex_separation",
       "kind": "junk_value_api",
-      "justification": "Every radicand in {243 / 343} is positive by positivity of its integer factors and divisors. Real.sqrt therefore gives the positive root throughout."
+      "justification": "The index constant uses the nonnegative real square root of 243/343, a strictly positive rational. The negative-input convention never applies."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl06_infinite_dim_upper_half",
       "kind": "division_operator",
-      "justification": "All divisions are in ℝ. The full set of denominators is {2}, so each divisor is strictly positive and no truncation occurs."
+      "justification": "Every occurrence of 1/2 in the statement uses real division by the positive constant 2."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl07_c_l2_positivity",
       "kind": "division_operator",
-      "justification": "The real divisors 243 and 10000 are positive. With a=√(343/243)>0, the other divisor a+√2·(a+1) is strictly positive in both occurrences."
+      "justification": "The real divisors 243 and 10000 are positive. With d = √(343/243) > 0, the denominator d + √2(d + 1) is strictly positive in both copies of the lower bound."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl07_c_l2_positivity",
       "kind": "junk_value_api",
-      "justification": "Every radicand in {343 / 243, 2} is positive by positivity of its integer factors and divisors. Real.sqrt therefore gives the positive root throughout."
+      "justification": "Both instances of the lower bound use real roots of 343/243 and 2. Each input is strictly positive, as are the roots."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl07_strict_breach",
       "kind": "division_operator",
-      "justification": "The divisors 25, 10000 and 2 are positive reals, and √2762>0 since 2762>0. Both the quotient bound and the reciprocal index bound use ordinary real division."
+      "justification": "The real divisors are 25, √2762, 10000 and 2. In particular 2762 > 0 implies √2762 > 0 in every occurrence of the reciprocal bound."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.cl07_strict_breach",
       "kind": "junk_value_api",
-      "justification": "Every radicand in {2762} is positive by positivity of its integer factors and divisors. Real.sqrt therefore gives the positive root throughout."
+      "justification": "Each real square root has argument 2762 > 0. Its positive value supports the distance estimate and inversion in the index bound."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.continuousMap_secondNumericalIndex_ge_half",
       "kind": "division_operator",
-      "justification": "All divisions are in ℝ. The full set of denominators is {2}, so each divisor is strictly positive and no truncation occurs."
+      "justification": "Every occurrence of 1/2 in the statement uses real division by the positive constant 2."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.nonIsolated_gDelta_gives_half",
       "kind": "division_operator",
-      "justification": "All divisions are in ℝ. The full set of denominators is {2}, so each divisor is strictly positive and no truncation occurs."
+      "justification": "Every occurrence of 1/2 in the statement uses real division by the positive constant 2."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.numericalRadius",
       "kind": "junk_value_api",
-      "justification": "Each |f(Tx)| is between 0 and ‖T‖. A nonzero space has a norming pair by Hahn–Banach. On the zero space the empty real supremum gives the correct radius 0 for its sole operator."
+      "justification": "The unit vector and functional give |f(Tx)| ≤ ‖T‖ by normingPair_apply_le. On a nontrivial space exists_normingPair supplies a state. On the zero space Real.sSup_empty gives radius zero, as handled in numericalRadius_le_of."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.quotientNorm",
       "kind": "junk_value_api",
-      "justification": "The zero operator has radius zero, so the set of distances contains ‖T‖. All distances are nonnegative, giving a genuine real infimum without requiring attainment."
+      "justification": "Every distance is a nonnegative operator norm. The zero operator has zero radius by numericalRadius_zero, so ‖T‖ belongs to the set. Its real infimum always has a nonempty domain bounded below."
     },
     {
       "declaration": "SecondNumericalIndexHilbertFunctionSpaces.secondNumericalIndex",
       "kind": "junk_value_api",
-      "justification": "All radii are nonnegative. For nonzero X a norming pair gives ‖I−A‖ ≥ 1 whenever v(A)=0, and A=0 attains 1. Thus q(I)=1. Only X=0 has an empty sphere, with real infimum 0. Every index assertion here concerns a nonzero space."
+      "justification": "The radii are bounded below by zero. On any nontrivial space quotientNorm_id supplies a point of the quotient unit sphere. On the zero space the sphere is empty and the real infimum is zero. No positive lower bound is claimed for that case."
     }
   ],
+  "verdict": "PASS",
+  "blocking_reds": 0,
   "shipped_source_files": 15
 }

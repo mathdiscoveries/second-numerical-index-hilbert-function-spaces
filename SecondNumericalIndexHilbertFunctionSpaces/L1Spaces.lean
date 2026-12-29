@@ -25,22 +25,22 @@ set_option autoImplicit false
 /-!
 # Theorem Package 4 (Part 1): Exact Second Numerical Index and Lie Algebra of `L₁(μ, H)` (`CL-04`)
 
-Proves unconditionally in pure-kernel Lean 4 for ANY positive measure space `(Ω, Σ, μ)` (NOT
-assumed σ-finite) and any finite-dimensional or separable infinite-dimensional real Hilbert space
-`H` with `2 ≤ Module.rank ℝ H`:
+This module proves Steps 1–2 of `CL-04` for arbitrary positive measure spaces `(Ω, Σ, μ)`,
+without a σ-finiteness assumption.
 - Maximal pairwise essentially disjoint finite-measure families `EssDisjFamily` via Zorn's lemma,
   unconditional `HasSum` band-projection decomposition of `L₁(μ, H)`, and local SOT-measurable
   skew multipliers `IsLocalSkewMultiplier`.
-- **Step 1 (`l1_localization_state_le`)**: fundamental localization state inequality (4.1) on
-  arbitrary `(Ω, μ)` and arbitrary real Hilbert `H`.
-- **Step 2 (`l1_finDim_projection_and_residual`)**: finite-dimensional `H` contractive projection
-  `P : L(L₁(μ, H)) → Z(L₁(μ, H))` with sharp residual bound `‖U - P U‖ ≤ √(343/243) * v(U)`.
-- **Step 3 (`cl04_L1_projection_and_residual`)**: extension to arbitrary separable real Hilbert `H`
-  (covering both finite-dimensional and separable infinite-dimensional `H`) plus exact Lie algebra
-  characterization `Z(L₁(μ, H)) = IsLocalSkewMultiplier`.
-- **Step 4 (`cl04_L1_exact_index`, `cl04_L1_rank_one`, `cl04_complex_L1`)**: exact value
-  `n'(L₁(μ, H)) = √(243/343)` whenever `2 ≤ Module.rank ℝ (Ω →₁[μ] ℝ)` (and `1` when rank is `1`),
-  and Corollary 4.4 `n'(L₁(μ, ℂ)_ℝ) = √(243/343)` whenever `2 ≤ Module.rank ℝ (Ω →₁[μ] ℝ)`.
+- **Step 1 (`l1_localization_state_le`)** proves the localization state inequality (4.1)
+  for a measurable set of finite positive measure and a unit vector in a real Hilbert space `H`.
+- **Step 2 (`l1_finDim_projection_on_family`)** takes a finite-dimensional real Hilbert space `H`
+  with `2 ≤ Module.rank ℝ H`, a maximal essentially disjoint family `ℱ` of measurable sets of
+  finite positive measure, and an orthonormal basis `b` of `H`. It constructs a contractive
+  linear projection `P` on `L(L₁(μ, H))`. For every operator `U`, `P U` is a local skew multiplier
+  on `ℱ`, `v(P U) = 0` and `‖U - P U‖ ≤ √(343/243) * v(U)`.
+
+`L1Theorem.lean` proves Steps 3–4, including the extension to separable real Hilbert spaces
+of dimension at least two, the Lie algebra characterization, the exact index results,
+the scalar rank-one case and the complex specialization.
 -/
 
 @[expose] public section

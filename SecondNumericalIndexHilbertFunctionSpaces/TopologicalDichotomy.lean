@@ -43,8 +43,8 @@ Proves unconditionally in pure-kernel Lean 4:
   `F ⊆ K` whose complement `Fᶜ` is not `C*`-embedded in `K` (`¬ IsCStarEmbedded Fᶜ`), if `F`
   admits either a continuous retraction `r : C(K, K)` onto `F` or a contractive constant-trace
   extension operator on `C(K, H)` (fixing values on `F` and mapping every function constant `= v`
-  on `F` to the constant function `v` on all of `K`), then `v(T) = 1`, `‖T + Z‖ = 2`, and
-  `n'(C(K, H)) = 1/2`.
+  on `F` to the constant function `v` on all of `K`), then there exists an operator `T` with
+  `v(T) = 1` and `‖T + Z‖ = 2`, and `n'(C(K, H)) = 1/2`.
 - Non-isolated `G_δ` corollary (`nonIsolated_gDelta_gives_half`): For every finite-dimensional
   real Hilbert space `H` with `2 ≤ dim H < ∞`, any compact Hausdorff `K` with a non-isolated `G_δ`
   point satisfies `n'(C(K, H)) = 1/2` (covering `[0, 1]`, Cantor set, `ω + 1`; finite

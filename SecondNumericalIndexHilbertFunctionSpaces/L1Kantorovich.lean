@@ -34,9 +34,10 @@ Provides the scalar operator-theoretic foundation for Theorem 4.3 (`CL-04`):
   into positive bounded operators on `L₁(μ, ℝ)` for finite positive measure `μ`.
 - **Lemma 4.2 (`l1_positive_partition_limit`)**: strong `L₁` convergence of finite measurable
   partition compressions `D_π(P) f → m_P · f` for positive `P ∈ L(L₁(μ, ℝ))`.
-- **Signed corollary (`l1_scalar_op_partition_limit`)**: for arbitrary `T ∈ L(L₁(μ, ℝ))`,
-  existence of a bounded measurable multiplier `m_T` (`|m_T(t)| ≤ ‖T‖`) with `D_π(T) f → m_T · f`
-  in `L₁(μ, ℝ)`, plus a.e. uniqueness and linearity of `m_T`.
+- **Signed corollary**. For finite positive measure `μ` and any `T ∈ L(L₁(μ, ℝ))`,
+  `l1_scalar_op_partition_limit` gives a measurable `m_T` with `|m_T(t)| ≤ ‖T‖` for all `t`.
+  As finite measurable partitions refine, `D_π(T) f → m_T · f` in `L₁(μ, ℝ)` for every `f`
+  in that space. `l1_partition_limit_ae_eq` proves a.e. uniqueness of this multiplier.
 -/
 
 @[expose] public section
@@ -366,7 +367,7 @@ structure FinMeasPartition (Ω : Type*) [MeasurableSpace Ω] where
 
 namespace FinMeasPartition
 
-/-- Refinement partial order: `π₁.Refines π₂` means every piece of `π₂` is contained in a piece of `π₁`. -/
+/-- Refinement preorder: `π₁.Refines π₂` means every piece of `π₂` is contained in a piece of `π₁`. -/
 def Refines (π₁ π₂ : FinMeasPartition Ω) : Prop :=
   ∀ j : Fin π₂.n, ∃ i : Fin π₁.n, π₂.sets j ⊆ π₁.sets i
 

@@ -1,22 +1,14 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, `dossier_code_sha256` equals the normalized Lean code SHA-256 of the shipped file under the rule above, and matches `receipt.json` `per_file_code_signatures[path].code_sha256` for audited proof-library files listed in that map (specification files such as `Challenge.lean` are not listed in `per_file_code_signatures` and are verified directly by normalizing the shipped file). In verification receipts and fidelity manifests, `sources_sha256` hashes the shipped `.lean` source files, whereas `source_doc_sha256` (when present) hashes the shipped `source_doc` file itself.",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
   "files": [
-    {
-      "path": ".zenodo.json",
-      "source_sha256": "17f5e7df75960ba37a805cd7f7539d410f88caf944f559d04dbade9cecf4ecab",
-      "source_lines": 80,
-      "reader_sha256": "cba5d8f814dab41c9218ec74e0eb388303125e20f9864b509832abcbbc45fd02",
-      "reader_lines": 90,
-      "summary": "standalone reader metadata export"
-    },
     {
       "path": "Challenge.lean",
       "source_sha256": "4117e59a9710b26163423b9b4b76454296b1f4833138e0858325ef8b4f07fc67",
       "source_lines": 492,
       "reader_sha256": "4117e59a9710b26163423b9b4b76454296b1f4833138e0858325ef8b4f07fc67",
       "reader_lines": 492,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "summary": "Comments edited after the audit; Lean code unchanged.",
       "dossier_sha256": "511082574be9bb3f6d90cecd83d7a7b54ae32534c263dded7c5f097ef25f4860",
       "dossier_code_sha256": "7569e25ab0a729f3b6d28e155b8e706177e5a81470062bdd1327c6aeffcc01f0",
       "dossier_doc_slots": [
@@ -153,12 +145,12 @@
     },
     {
       "path": "SecondNumericalIndexHilbertFunctionSpaces.lean",
-      "source_sha256": "c091fdbf94acb7f7dc4bd4e6f778edc99724c1827562914ad6546aaf5969f323",
-      "source_lines": 47,
-      "reader_sha256": "c091fdbf94acb7f7dc4bd4e6f778edc99724c1827562914ad6546aaf5969f323",
-      "reader_lines": 47,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "1d835e2f8c3b5ca728bd0beb890b1a22b69150b49d114b463e04d9e3dea19c9d",
+      "source_sha256": "ef872e889cd24c5673b48d7712d8b8b75d49c30d99b5ab7e72ac58f4952931c2",
+      "source_lines": 52,
+      "reader_sha256": "ef872e889cd24c5673b48d7712d8b8b75d49c30d99b5ab7e72ac58f4952931c2",
+      "reader_lines": 52,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "c091fdbf94acb7f7dc4bd4e6f778edc99724c1827562914ad6546aaf5969f323",
       "dossier_code_sha256": "9efa6bbae839339018821b565507dc5ca5955b68305b39f9661225d10bb2efb0",
       "dossier_doc_slots": [
         [
@@ -166,16 +158,20 @@
           false,
           "mod_doc"
         ]
+      ],
+      "dossier_sha256s": [
+        "c091fdbf94acb7f7dc4bd4e6f778edc99724c1827562914ad6546aaf5969f323",
+        "1d835e2f8c3b5ca728bd0beb890b1a22b69150b49d114b463e04d9e3dea19c9d"
       ]
     },
     {
       "path": "SecondNumericalIndexHilbertFunctionSpaces/ContinuousMapLie.lean",
-      "source_sha256": "bdc4d3ac48a57a043bdf7c437d1ea8c57b76d1ef7f7bbd9c8b75f893460fa28b",
-      "source_lines": 954,
-      "reader_sha256": "bdc4d3ac48a57a043bdf7c437d1ea8c57b76d1ef7f7bbd9c8b75f893460fa28b",
-      "reader_lines": 954,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "5ccc99791a5cc7626a94934c14a46eea8bb172d4f250e1761b0277a90bd851b8",
+      "source_sha256": "6b1000e3b2ace55f81dc564585ffcfe97a497be23e1c9925fdb3f30929a8814a",
+      "source_lines": 955,
+      "reader_sha256": "6b1000e3b2ace55f81dc564585ffcfe97a497be23e1c9925fdb3f30929a8814a",
+      "reader_lines": 955,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "bdc4d3ac48a57a043bdf7c437d1ea8c57b76d1ef7f7bbd9c8b75f893460fa28b",
       "dossier_code_sha256": "8876af21794c2d7b235e565912b6ff79ed731e465ae7e59bbf55239abf639974",
       "dossier_doc_slots": [
         [
@@ -233,6 +229,10 @@
           false,
           "decl_doc"
         ]
+      ],
+      "dossier_sha256s": [
+        "bdc4d3ac48a57a043bdf7c437d1ea8c57b76d1ef7f7bbd9c8b75f893460fa28b",
+        "5ccc99791a5cc7626a94934c14a46eea8bb172d4f250e1761b0277a90bd851b8"
       ]
     },
     {
@@ -241,7 +241,7 @@
       "source_lines": 163,
       "reader_sha256": "44e2e4b871d40454225db760bfcafc6e7f0f4300d28c4f918ad0267a1752bc5b",
       "reader_lines": 163,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "summary": "Comments edited after the audit; Lean code unchanged.",
       "dossier_sha256": "d70f4ed4803fe3283b9dd71e52065e14aa2e98adab6bc1ec1f2676e3fe6f98cf",
       "dossier_code_sha256": "d2566eb638e2a7948cc957c03ec381074d605f1db505ca37578c4b23b76225cd",
       "dossier_doc_slots": [
@@ -333,7 +333,7 @@
       "source_lines": 1850,
       "reader_sha256": "da98d1be3a58381ebb40b4cf706355f78f4d16894a508020bab04c330740f854",
       "reader_lines": 1850,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "summary": "Comments edited after the audit; Lean code unchanged.",
       "dossier_sha256": "337c84ea114b47d708dadef4be08211be1baf528022b5743173a647d7a1a8fbc",
       "dossier_code_sha256": "8d737a9c515bf2f493a17c41b38a1a9632c4bce51791aec8ddc7002fedf6fb26",
       "dossier_doc_slots": [
@@ -446,12 +446,12 @@
     },
     {
       "path": "SecondNumericalIndexHilbertFunctionSpaces/L1Kantorovich.lean",
-      "source_sha256": "153d21143e69a5f509ab7baa8f915b5628ef29e2660857826590eaeeb45acaef",
-      "source_lines": 1968,
-      "reader_sha256": "153d21143e69a5f509ab7baa8f915b5628ef29e2660857826590eaeeb45acaef",
-      "reader_lines": 1968,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "1c8e1fecd720c9777661d1c2ee0cdf4313c83f7cb39002846ddd97fdde480126",
+      "source_sha256": "63c82387a7d034fa7a354c85c89e696ce23d2f0eefc86d3b3e6633b076991d60",
+      "source_lines": 1969,
+      "reader_sha256": "63c82387a7d034fa7a354c85c89e696ce23d2f0eefc86d3b3e6633b076991d60",
+      "reader_lines": 1969,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "153d21143e69a5f509ab7baa8f915b5628ef29e2660857826590eaeeb45acaef",
       "dossier_code_sha256": "63d357b5d8a23e0ec825ba2641d239178bfbf565ccbbf726b20ee66b50c7475e",
       "dossier_doc_slots": [
         [
@@ -571,18 +571,19 @@
         ]
       ],
       "dossier_sha256s": [
+        "153d21143e69a5f509ab7baa8f915b5628ef29e2660857826590eaeeb45acaef",
         "1c8e1fecd720c9777661d1c2ee0cdf4313c83f7cb39002846ddd97fdde480126",
         "b404166c63b4507583111430294dddab1ff532df65300eee6e33941fa7d66e9d"
       ]
     },
     {
       "path": "SecondNumericalIndexHilbertFunctionSpaces/L1Spaces.lean",
-      "source_sha256": "2680646f8f90dbf712e6bb828c9da54f7b28e2cf0f3122a8dd7ab27d21b15b18",
+      "source_sha256": "9da74ac46b926e67d45cd4d83bde5a8ebfdbc7f1ec37fa3f42577ab16f0609cc",
       "source_lines": 2684,
-      "reader_sha256": "2680646f8f90dbf712e6bb828c9da54f7b28e2cf0f3122a8dd7ab27d21b15b18",
+      "reader_sha256": "9da74ac46b926e67d45cd4d83bde5a8ebfdbc7f1ec37fa3f42577ab16f0609cc",
       "reader_lines": 2684,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "9bea5c318a423bbde1c15801ae25a2876a581de21089b26d64450fc215ebbc61",
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "2680646f8f90dbf712e6bb828c9da54f7b28e2cf0f3122a8dd7ab27d21b15b18",
       "dossier_code_sha256": "dd2a2b2b0d9ade0a1681dfeac7fad5d0b54fbfa4c79d9ed5a0eb781768da464e",
       "dossier_doc_slots": [
         [
@@ -640,16 +641,20 @@
           false,
           "decl_doc"
         ]
+      ],
+      "dossier_sha256s": [
+        "2680646f8f90dbf712e6bb828c9da54f7b28e2cf0f3122a8dd7ab27d21b15b18",
+        "9bea5c318a423bbde1c15801ae25a2876a581de21089b26d64450fc215ebbc61"
       ]
     },
     {
       "path": "SecondNumericalIndexHilbertFunctionSpaces/L1Theorem.lean",
-      "source_sha256": "aae93f9f25dac1fd680ea56b8f495bb92742f3c43e1e42a4d59c3a18fb7732d5",
-      "source_lines": 2514,
-      "reader_sha256": "aae93f9f25dac1fd680ea56b8f495bb92742f3c43e1e42a4d59c3a18fb7732d5",
-      "reader_lines": 2514,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "1f5fe19569b7a8a1c517db8ed1a467346b908750389ad2f173a3ed8638496041",
+      "source_sha256": "f25b92fd54bb78a0f22a0d85f8e630ad956b0ad888fdf9011ef46357c35127b4",
+      "source_lines": 2515,
+      "reader_sha256": "f25b92fd54bb78a0f22a0d85f8e630ad956b0ad888fdf9011ef46357c35127b4",
+      "reader_lines": 2515,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "aae93f9f25dac1fd680ea56b8f495bb92742f3c43e1e42a4d59c3a18fb7732d5",
       "dossier_code_sha256": "95806cf7da80ca59dca53c8c19ab99c4db87beaf001b51fe49e00609ebc673a3",
       "dossier_doc_slots": [
         [
@@ -747,6 +752,10 @@
           false,
           "decl_doc"
         ]
+      ],
+      "dossier_sha256s": [
+        "aae93f9f25dac1fd680ea56b8f495bb92742f3c43e1e42a4d59c3a18fb7732d5",
+        "1f5fe19569b7a8a1c517db8ed1a467346b908750389ad2f173a3ed8638496041"
       ]
     },
     {
@@ -755,7 +764,7 @@
       "source_lines": 1486,
       "reader_sha256": "73d5ffcfad30d7ee48556b8c0f411a22a493d0a57808e245abe5ba628c3fa5ae",
       "reader_lines": 1486,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "summary": "Comments edited after the audit; Lean code unchanged.",
       "dossier_sha256": "d67e54eea2007b126c5c37ad2a2ad6ab377c31a984017614d29f96825a9dd2dd",
       "dossier_code_sha256": "fcddd584168fd577c5fa8a429c3f20642c278700705633010304eeeb2c134f6e",
       "dossier_doc_slots": [
@@ -812,7 +821,7 @@
       "source_lines": 1880,
       "reader_sha256": "fb1deb4887c038b67d2a3fc6d1e16476ad1b5a2da686525638b916b475235739",
       "reader_lines": 1880,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "summary": "Comments edited after the audit; Lean code unchanged.",
       "dossier_sha256": "8ca4d4f61cf32b9ab119d661b713a03c8f05b34e15e54080b2831338dbd32131",
       "dossier_code_sha256": "d4f90359e9f95da1b364c1687920abc05f78447ae42e7598a017d72327213705",
       "dossier_doc_slots": [
@@ -953,7 +962,7 @@
       "source_lines": 1084,
       "reader_sha256": "d0a4b8bbaf3933364997f08c5a650fcb3190333ce2ac6b1c7ca9f1e199204bac",
       "reader_lines": 1084,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "summary": "Comments edited after the audit; Lean code unchanged.",
       "dossier_sha256": "484707b9ac515aa56bbd9dfce641601a16c95419b5af15e71e8a95443b92973a",
       "dossier_code_sha256": "bce9925cc6e1af87d5f3a8ef3be7c430d72982ee42910eaa60847b2cbfd806a3",
       "dossier_doc_slots": [
@@ -1045,7 +1054,7 @@
       "source_lines": 753,
       "reader_sha256": "101e2cfe9cb9cb29943e72407d7064dc6e4d14d13be6ddda4a317fc1322de931",
       "reader_lines": 753,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "summary": "Comments edited after the audit; Lean code unchanged.",
       "dossier_sha256": "d3314427214314197a568507292b701111f39730c59cd4e497562d04b2211ab0",
       "dossier_code_sha256": "e8189794d3106d3785391d494030b52430a68147656a4a6fe0f56368127df115",
       "dossier_doc_slots": [
@@ -1077,7 +1086,7 @@
       "source_lines": 1564,
       "reader_sha256": "aa3d53450d4c0761af1539cd685fc2e88df1ae1a83d8b541364a32ef640842f5",
       "reader_lines": 1564,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "summary": "Comments edited after the audit; Lean code unchanged.",
       "dossier_sha256": "07e87e31e5a0ef7c053018805e7818c5ec5bbbb3accb94b55a3b468ee83f03ef",
       "dossier_code_sha256": "abb929a655a2434432b771c0d8e7d216ed4254a9c97c9e104d797b699cef7332",
       "dossier_doc_slots": [
@@ -1220,12 +1229,12 @@
     },
     {
       "path": "SecondNumericalIndexHilbertFunctionSpaces/TopologicalDichotomy.lean",
-      "source_sha256": "c9047f6c69d290bea73b7f63ab5706f8801d62bc603c705fbc796c3d07c669cd",
+      "source_sha256": "7ef6363fdc0d81dca921c0c61b90bacd75ed492198a67576f22683916f05aa0f",
       "source_lines": 3078,
-      "reader_sha256": "c9047f6c69d290bea73b7f63ab5706f8801d62bc603c705fbc796c3d07c669cd",
+      "reader_sha256": "7ef6363fdc0d81dca921c0c61b90bacd75ed492198a67576f22683916f05aa0f",
       "reader_lines": 3078,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "455f9f4a022925a965e5e665ea9dcb36a1a023138d6251b856c108cd27d63b5b",
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "c9047f6c69d290bea73b7f63ab5706f8801d62bc603c705fbc796c3d07c669cd",
       "dossier_code_sha256": "5095843077a4c3a53996d0560178abc66d6a016de739d1790adfbc207b261c41",
       "dossier_doc_slots": [
         [
@@ -1365,18 +1374,19 @@
         ]
       ],
       "dossier_sha256s": [
+        "c9047f6c69d290bea73b7f63ab5706f8801d62bc603c705fbc796c3d07c669cd",
         "455f9f4a022925a965e5e665ea9dcb36a1a023138d6251b856c108cd27d63b5b",
         "4221f68ceb6ed70c9d52f1ae2ea82d4dc177fb58aed579ed62a92c0c84650ca0"
       ]
     },
     {
       "path": "SecondNumericalIndexHilbertFunctionSpaces/Verify.lean",
-      "source_sha256": "ab4779d353bb97901a4f4879aa63d54771914967170913f07fb157accbac29b6",
+      "source_sha256": "5387ce991179048a6b2e91512879b00e02d36a1cd6b62ae8fb21b32fcb103db1",
       "source_lines": 221,
-      "reader_sha256": "ab4779d353bb97901a4f4879aa63d54771914967170913f07fb157accbac29b6",
+      "reader_sha256": "5387ce991179048a6b2e91512879b00e02d36a1cd6b62ae8fb21b32fcb103db1",
       "reader_lines": 221,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "bb8035ea4143dc3511748edb651dfa0a99420624f5d1d597f02bfd5dd6cc291f",
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "ab4779d353bb97901a4f4879aa63d54771914967170913f07fb157accbac29b6",
       "dossier_code_sha256": "ca23a500c2badacabf532f963e1c0845ef0d324aa3fa686c364b1d390ea80e09",
       "dossier_doc_slots": [
         [
@@ -1394,29 +1404,33 @@
           false,
           "mod_doc"
         ]
+      ],
+      "dossier_sha256s": [
+        "ab4779d353bb97901a4f4879aa63d54771914967170913f07fb157accbac29b6",
+        "bb8035ea4143dc3511748edb651dfa0a99420624f5d1d597f02bfd5dd6cc291f"
       ]
     },
     {
       "path": "SecondNumericalIndexHilbertFunctionSpaces/fidelity.json",
-      "source_sha256": "d5c6518d447bb8031250d2cdd81b0239872e36110d685dc41527c10d4ddb011d",
-      "source_lines": 633,
-      "reader_sha256": "5931c8718ce40da544f6466822515ff1bb0df7eec5d597349b5aa63bfddaf7a8",
-      "reader_lines": 609,
+      "source_sha256": "691fb449641377b09dda2a484a20f58a54c8bee754d96d8e5e466b9f4ca9f1ee",
+      "source_lines": 695,
+      "reader_sha256": "f2085011c5bcb94c8f11534b951b4c489c9658d2b110c771cf9c593234953ebf",
+      "reader_lines": 678,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "SecondNumericalIndexHilbertFunctionSpaces/receipt.json",
-      "source_sha256": "173488c9ad9ced914fe082d3824044687cf60ce1d8edebf182e46b02fea8a5b8",
-      "source_lines": 4519,
-      "reader_sha256": "3c7762ae1c0fb33f4e8d35deb3cd66c9bc6f36fb5293e6c246291585f20bf158",
-      "reader_lines": 4243,
+      "source_sha256": "b82239bb0a6fda07da57fd7d215c13a3b2d3a6a26b26cada833fa30ea2a795f4",
+      "source_lines": 4561,
+      "reader_sha256": "1db23851bbb1c291e6fccaaf97831a0ea0d23a6669395acf04be08fe9ce4c4b2",
+      "reader_lines": 4244,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "436cb5551272b4292f632d37b62e7e5862717914479457b03e1b5c08fefe9754",
-      "source_lines": 224,
-      "reader_sha256": "368cef52b0199ee3a60c20987ddc50f9405ee5df7559e14619e9160c85ca2921",
+      "source_sha256": "0e7e57537d117ef28a73ec9bb50c9a75ea1cb8f27288ba60acd0dcb4e1bf7dfe",
+      "source_lines": 245,
+      "reader_sha256": "9b6b872e5cb900650b8a93ee46d99360c069d088bb85f72361c84e2afefe9283",
       "reader_lines": 245,
       "summary": "standalone reader metadata export"
     }

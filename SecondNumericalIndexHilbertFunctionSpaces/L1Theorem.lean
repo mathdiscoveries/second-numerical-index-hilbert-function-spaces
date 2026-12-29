@@ -28,8 +28,9 @@ Completes Theorem 4.3 and Corollary 4.4 (`CL-04`) in pure-kernel Lean 4:
   `P : L(L₁(μ, H)) → Z(L₁(μ, H))` onto the bounded local SOT-measurable skew multipliers
   satisfying `‖U - P U‖ ≤ √(343/243) * v(U)`, and proves `Z(L₁(μ, H)) = IsLocalSkewMultiplier`.
 - **Step 4 (`cl04_L1_upper_bound`, `cl04_L1_rank_one`, `cl04_L1_exact_index`)**: proves
-  `n'(L₁(μ, H)) = √(243/343)` whenever `2 ≤ Module.rank ℝ (Ω →₁[μ] ℝ)` (and `1` when
-  `Module.rank ℝ (Ω →₁[μ] ℝ) = 1`).
+  `n'(L₁(μ, H)) = √(243/343)` for separable real Hilbert spaces `H` of dimension at least two
+  whenever `2 ≤ Module.rank ℝ (Ω →₁[μ] ℝ)`. For any nonzero real Hilbert space `H`, the index
+  is `1` when `Module.rank ℝ (Ω →₁[μ] ℝ) = 1`.
 - **Corollary 4.4 (`cl04_complex_L1`)**: `n'(L₁(μ, ℂ)_ℝ) = √(243/343)` whenever
   `2 ≤ Module.rank ℝ (Ω →₁[μ] ℝ)`.
 -/

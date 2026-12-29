@@ -27,10 +27,12 @@ Quot.sound}` only):
 - `Defs`, `Basic`, `PlanarCore`: definitions, core `n'(X)` API, and self-contained sharp constant
   `c = √(243/343) = 9√21/49` via planar and arbitrary-dimension Hilbert row/column inequalities.
 - `SequenceSpaces`: `CL-01` (`c₀(Γ, H)`, `ℓ∞(Γ, H)`, `ℓ₁(Γ, H)`, singleton `|Γ| = 1`, finite `K`,
-  and `C(βΓ, H)`).
-- `ContinuousMapLie`: `CL-06(1)` (`Z(C(K, H))` SOT-continuous skew multipliers), `CL-02(1)`
-  (universal upper bound `n'(C(K, H)) ≤ √(243/343)`), and universal lower bound `1/2 ≤ n'(C(K, H))`
-  for finite-dimensional `H`.
+  and `C(βΓ, H)` for discrete `Γ`).
+- `ContinuousMapLie`: `CL-06(1)` (`Z(C(K, H))` consists of bounded SOT-continuous skew
+  multipliers for compact Hausdorff `K` and any real inner product space `H`), `CL-02(1)`
+  (upper bound `n'(C(K, H)) ≤ √(243/343)` for compact Hausdorff `K` with `|K| ≥ 2` and real Hilbert
+  space `H` with `dim H ≥ 2`), and lower bound `1/2 ≤ n'(C(K, H))` for nonempty compact Hausdorff
+  `K` and nonzero finite-dimensional real Hilbert space `H`.
 - `TopologicalDichotomy`: `CL-02(2)` (extremally disconnected `K`), `CL-03(1)` (retraction /
   constant-trace extension criterion and non-isolated `G_δ` corollary), and `CL-03(2)` (ZFC
   witnesses `[0, 1]^κ`, `{0, 1}^κ`, `α(κ)`, `βℕ` contrast, and the basically disconnected `F`-space
@@ -38,10 +40,13 @@ Quot.sound}` only):
 - `LinftySpaces`: `CL-02(3)` and Corollary 4.4(2) (σ-finite `L_∞(μ, H)` and `L_∞(μ, ℂ)_ℝ`).
 - `L1Kantorovich`, `L1Spaces`, `L1Theorem`: `CL-04` (arbitrary positive-measure `L₁(μ, H)` for
   finite-dimensional or separable infinite-dimensional `H`, rank-1 case, and `L₁(μ, ℂ)_ℝ`).
-- `MeasuresDual`: `CL-05` (existential Bochner `L₁` isometry for `StrongDual ℝ C(K, H)` via a
-  disjoint-sum measure witness in the proof, exact dual index `√(243/343)`, and strict dual
-  separation `n'(StrongDual ℝ C(K, H)) > n'(C(K, H))` with gap `> 0.3416`).
-- `InfiniteDimBreach`: `CL-06(2)` (universal `n'(C(K, H)) ≤ 1/2` for infinite `K`, `dim H = ∞`),
-  `CL-07(1)` (strict breach `n'(C(K, H)) ≤ 25/√2762 < 0.4757 < 1/2` at any non-isolated `G_δ`
-  point), and `CL-07(2)` (strict positivity `n'(c(ℓ₂)) > 0.2335 > 0`).
+- `MeasuresDual` (`CL-05`) gives a Bochner `L₁` isometry for `StrongDual ℝ C(K, H)` and exact dual
+  index `√(243/343)` for compact Hausdorff `K` with `|K| ≥ 2` and real Hilbert space `H` with
+  `2 ≤ dim H < ∞`. If `K` also has a non-isolated `G_δ` point or satisfies the retraction or
+  extension criterion of `CL-03(1)`, then `n'(StrongDual ℝ C(K, H)) - n'(C(K, H)) > 0.3416`.
+- `InfiniteDimBreach`: `CL-06(2)` (`n'(C(K, H)) ≤ 1/2` for infinite compact Hausdorff `K` and
+  infinite-dimensional real inner product space `H`),
+  `CL-07(1)` (strict breach `n'(C(K, H)) ≤ 25/√2762 < 0.4757 < 1/2` for infinite-dimensional real
+  inner product space `H` when compact Hausdorff `K` has a non-isolated `G_δ` point), and
+  `CL-07(2)` (strict positivity `n'(c(ℓ₂)) > 0.2335 > 0`).
 -/

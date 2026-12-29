@@ -31,7 +31,8 @@ Proves for compact Hausdorff spaces `K`:
 - Spectral-free pointwise 2-plane bisector bound (`continuousMap_pointwise_two_v_bound`): for
   every real Hilbert space `H`, every `T : C(K, H) →L[ℝ] C(K, H)`, every `t : K`, and every
   `x : C(K, H)`, `‖(T x) t - skewPart (constField T t) (x t)‖ ≤ 2 * numericalRadius T * ‖x‖`
-  (used both at `t = ∞` in Theorem 5.4 and for `n'(C(K, H)) ≥ 1/2` in finite dim).
+  (used at `t = ∞` in Theorem 5.4 and for `n'(C(K, H)) ≥ 1/2` when `K` is nonempty and `H` is
+  nonzero and finite-dimensional).
 -/
 
 @[expose] public section

@@ -12,10 +12,10 @@ set_option autoImplicit false
 /-!
 # Axiom Audit for `SecondNumericalIndexHilbertFunctionSpaces`
 
-Prints the axiom dependencies of all 194 public theorems in the
-`SecondNumericalIndexHilbertFunctionSpaces` library (the 32 compared declarations in
-`Challenge.lean` / `Solution.lean` / `comparator.json` plus 162 supporting public
-library theorems). Every declaration must depend only on standard Lean axioms
+Prints the axiom dependencies of each declaration explicitly listed below.
+The 194 public declarations from the `SecondNumericalIndexHilbertFunctionSpaces` library
+include the 32 compared declarations in `Challenge.lean` / `Solution.lean` / `comparator.json`
+and 162 supporting declarations. Every declaration must depend only on standard Lean axioms
 (`propext`, `Classical.choice`, `Quot.sound`) with zero `sorryAx`, zero `Lean.ofReduceBool`,
 and zero `Lean.trustCompiler`.
 -/
