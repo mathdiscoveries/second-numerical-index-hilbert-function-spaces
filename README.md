@@ -9,7 +9,7 @@ Pure-kernel Lean 4 (`v4.35.0` + Mathlib `v4.35.0`) formalization checking **32 c
 
 ## Layout
 
-- Note: `READER_CHECKSUMS.json` maps the audited and shipped copies of the root Lean file, `ContinuousMapLie.lean`, `L1Kantorovich.lean`, `L1Spaces.lean`, `L1Theorem.lean`, `TopologicalDichotomy.lean` and `Verify.lean`. The field `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after the audit, with its Lean code unchanged, also carries its digest at the audit.
+- Note: `READER_CHECKSUMS.json` maps the audited and shipped copies of the root Lean file, `ContinuousMapLie.lean`, `Defs.lean`, `L1Kantorovich.lean`, `L1Spaces.lean`, `L1Theorem.lean`, `TopologicalDichotomy.lean` and `Verify.lean`. The field `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after the audit, with its Lean code unchanged, also carries its digest at the audit.
 - `Challenge.lean`: Standalone statement-first specification (32 compared declarations, pure term-mode definitions, `sorry` only as theorem placeholders).
 - `Solution.lean`: Proved re-export matching `Challenge.lean` and `comparator.json`.
 - `comparator.json`: Palomar Comparator manifest listing all 32 compared declaration names and permitted axioms `{propext, Classical.choice, Quot.sound}`.

@@ -26,7 +26,7 @@ planar extremal decomposition of `Hughes2026HilbertSum`, `doi:10.5281/zenodo.247
 - Lemma 1.1: scalar rational identity `343/243 - G(r) ≥ 0` on `[0, 1]` with unique equality at `r = 1/3`;
 - Lemma 1.2: planar quadratic-plus-linear row inequality with sharp constant `√(343/243)`;
 - Lemma 1.3: arbitrary-dimension Hilbert row/column seminorm inequality (`2 ≤ Module.rank ℝ H`);
-- Lemma 1.4: rank-2 operator `rank2Op e₁ e₂` satisfying the skew-invariant lower bound
+- Lemma 1.4: for orthonormal `e₁, e₂` and every skew-adjoint `K`, some unit `u` satisfies the lower bound
   `‖(rank2Op e₁ e₂ - K) u‖ + 8 |⟪e₂, u⟫| ≥ 7 √(7/3)` (`rank2Op_skew_lower`), used inside the full
   coupled two-coordinate witness (which has numerical radius `v ≤ 9`, quotient-norm floor
   `7 √(7/3)`, and ratio `9 / (7 √(7/3)) = √(243/343)`).

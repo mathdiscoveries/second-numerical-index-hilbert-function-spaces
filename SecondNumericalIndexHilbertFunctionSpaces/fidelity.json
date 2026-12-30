@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "discipline": "pure-math",
-  "sources_sha256": "c1a582d7e7dd78ede5de90b0f270a4304840ac2a8d7bb1b5c02d224bc1210bac",
+  "sources_sha256": "0adc59f3a3ea22950219b9db85e446dcacf8045e25f7081d6d8237f5312fe880",
   "scope": {
     "axiom_reports": 194,
     "compared_theorems": 32,
@@ -670,5 +670,6 @@
       "kind": "junk_value_api",
       "justification": "Numerical radii are nonnegative. On a nontrivial space quotientNorm_id places the identity on the quotient unit sphere. On the zero space quotientNorm_le_norm rules out distance one, and the real infimum of the empty set is zero by the stated convention."
     }
-  ]
+  ],
+  "shipped_source_files": 15
 }
