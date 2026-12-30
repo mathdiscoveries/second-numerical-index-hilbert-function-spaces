@@ -1,13 +1,16 @@
 """Exact checks behind the second numerical index of Hilbert-valued spaces.
 
-Every comparison below uses Python integers and fractions.Fraction only.
+The numerical checks use exact integers and fractions.Fraction. The script
+also compares containers, including dictionaries of decimal strings.
 No floating-point number is created. Square roots enter in two ways only:
 through integer enclosures from math.isqrt, or by comparing squares of
 nonnegative quantities. The constant of the paper is
 
     c = sqrt(243/343) = 9 sqrt(21)/49,    1/c = sqrt(343/243) = 7 sqrt(21)/27.
 
-Each check function records every comparison it evaluates in a ledger.
+The ledger records one Boolean per call to ok. It counts a compound test
+once and excludes control-flow comparisons such as the grid filter in
+check_breach_grid.
 The same functions are then run on deliberately wrong constants, and each
 such planted mutant must be rejected.
 """
@@ -458,7 +461,8 @@ def check_retraction(ok, norm_sq_bound=4):
 
 
 def check_l1(ok, gap_digits=3416):
-    """Absolute-sum witness for every s > 0, and the dual gap constants."""
+    """Samples of the absolute-sum witness bound at positive grid values of s,
+    and exact checks of the dual gap constants."""
     for u in sphere_points(4)[::2]:
         au = matvec(A3, u)
         alpha = dot(au, u)
