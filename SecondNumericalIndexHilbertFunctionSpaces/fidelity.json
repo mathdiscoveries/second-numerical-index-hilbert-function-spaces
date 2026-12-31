@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "discipline": "pure-math",
-  "sources_sha256": "0adc59f3a3ea22950219b9db85e446dcacf8045e25f7081d6d8237f5312fe880",
+  "sources_sha256": "72209140bc7730843ad5dee2d20cb674fa6f8295bfa2f627b151b1295c342372",
   "scope": {
     "axiom_reports": 194,
     "compared_theorems": 32,

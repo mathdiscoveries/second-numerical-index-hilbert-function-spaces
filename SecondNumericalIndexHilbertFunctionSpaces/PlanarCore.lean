@@ -868,9 +868,10 @@ theorem hilbert_row_functional_le (hH : (2 : Cardinal) ≤ Module.rank ℝ H)
     simp only [mul_one, mul_zero, add_zero, R]
   linarith
 
-/-- Lemma 1.3 (seminorm supremum form): for any nonempty symmetric bounded family `Φ ⊆ H*`
-with `q u = sSup {φ u | φ ∈ Φ}`, `‖symPart A u‖ + q u ≤ √(343/243) * V` whenever
-`|⟪v, A v⟫| + q v ≤ V` on `S_H`. -/
+/-- Lemma 1.3 (seminorm supremum form). For a real Hilbert space `H` of dimension at least two
+and a nonempty bounded symmetric family `Φ` in `H*`, let `q(u)` be the supremum of `φ(u)` over `Φ`.
+If `|⟪v, A v⟫| + q(v) ≤ V` on the unit sphere, then `‖symPart A u‖ + q(u) ≤ √(343/243) V` for every
+unit `u`. -/
 theorem hilbert_row_seminorm_le (hH : (2 : Cardinal) ≤ Module.rank ℝ H)
     (A : H →L[ℝ] H) {Φ : Set (StrongDual ℝ H)} (hΦne : Φ.Nonempty)
     (hΦsym : ∀ φ ∈ Φ, -φ ∈ Φ) (hΦbdd : ∃ M : ℝ, ∀ φ ∈ Φ, ‖φ‖ ≤ M)
@@ -909,7 +910,8 @@ theorem hilbert_row_seminorm_le (hH : (2 : Cardinal) ≤ Module.rank ℝ H)
 
 /-! ### Lemma 1.4: Extremal Rank-2 Witness Algebra -/
 
-/-- Extremal symmetric rank-2 operator `A u = 7 ⟪e₁, u⟫ e₁ - ⟪e₂, u⟫ e₂`. -/
+/-- For orthonormal `e₁` and `e₂` this formula gives the extremal symmetric rank-two operator
+`A u = 7 ⟪e₁, u⟫ e₁ - ⟪e₂, u⟫ e₂`. -/
 noncomputable def rank2Op (e₁ e₂ : H) : H →L[ℝ] H :=
   (7 : ℝ) • ((InnerProductSpace.toDual ℝ H e₁).smulRight e₁) -
     (InnerProductSpace.toDual ℝ H e₂).smulRight e₂
