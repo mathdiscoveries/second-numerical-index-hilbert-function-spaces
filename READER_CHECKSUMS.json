@@ -1426,7 +1426,7 @@
     },
     {
       "path": "SecondNumericalIndexHilbertFunctionSpaces/receipt.json",
-      "source_sha256": "26b61dd2f7b5950089ba9472de2017cb126aa7e685ea64ffa82540a3676d6041",
+      "source_sha256": "f3976742fba6c9f301a1a97fc67a2ceac45f9c4df54dd694cf061f223f4951e1",
       "source_lines": 4563,
       "reader_sha256": "ba2d4f3621fbd75780b096daa65cb500d5f71eea10a457278f5fc4ec85b26c98",
       "reader_lines": 4244,
@@ -1434,9 +1434,9 @@
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "c48e99b9f511ce31d88d1d1837a46aabcc1cc8ffab0cbe3caff081def95fb5f2",
+      "source_sha256": "ba7118edddfeeaa32b6b3dc86005ff22d098b3ad02d0d6973748eafa3bb7ab22",
       "source_lines": 245,
-      "reader_sha256": "1cf61f846fb574da6fa3f17f36cdbb23bac5a39b68f520971821ef5cf28714b3",
+      "reader_sha256": "f25362d44467daf56d4a3bffeee5e6c81a2b08f622e92cfd862361797845788b",
       "reader_lines": 245,
       "summary": "standalone reader metadata export"
     }
