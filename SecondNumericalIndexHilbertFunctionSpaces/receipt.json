@@ -764,7 +764,7 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "SecondNumericalIndexHilbertFunctionSpaces/Sanity.lean",
   "source_files": 15,
-  "sources_sha256": "72209140bc7730843ad5dee2d20cb674fa6f8295bfa2f627b151b1295c342372",
+  "sources_sha256": "00f7dba297e47c9f3dad4799931f6545f9d286676c00c1e1487d2c05d0b8ccd5",
   "per_file_sha256": {
     "SecondNumericalIndexHilbertFunctionSpaces.lean": "ef872e889cd24c5673b48d7712d8b8b75d49c30d99b5ab7e72ac58f4952931c2",
     "SecondNumericalIndexHilbertFunctionSpaces/Basic.lean": "adae9e74ea09cfc2f2e7bc1962e500af86449716eceac3902e9d229a6fef8447",
@@ -779,7 +779,7 @@
     "SecondNumericalIndexHilbertFunctionSpaces/PlanarCore.lean": "515b517053757e0328319a853ad93e995c3532f707af38f89a86e79a2518609d",
     "SecondNumericalIndexHilbertFunctionSpaces/Sanity.lean": "101e2cfe9cb9cb29943e72407d7064dc6e4d14d13be6ddda4a317fc1322de931",
     "SecondNumericalIndexHilbertFunctionSpaces/SequenceSpaces.lean": "aa3d53450d4c0761af1539cd685fc2e88df1ae1a83d8b541364a32ef640842f5",
-    "SecondNumericalIndexHilbertFunctionSpaces/TopologicalDichotomy.lean": "7ef6363fdc0d81dca921c0c61b90bacd75ed492198a67576f22683916f05aa0f",
+    "SecondNumericalIndexHilbertFunctionSpaces/TopologicalDichotomy.lean": "9916d005bc224030e65bca667db09e8cd1820714f029775099ab6d04af39f949",
     "SecondNumericalIndexHilbertFunctionSpaces/Verify.lean": "14eda3d0630abba33ff7127f70f8383c9214349a7a60c0571879e19e7d1fc1c0"
   },
   "inputs_sha256": {
@@ -796,7 +796,7 @@
     "SecondNumericalIndexHilbertFunctionSpaces/MeasuresDual.lean": "fb1deb4887c038b67d2a3fc6d1e16476ad1b5a2da686525638b916b475235739",
     "SecondNumericalIndexHilbertFunctionSpaces/PlanarCore.lean": "515b517053757e0328319a853ad93e995c3532f707af38f89a86e79a2518609d",
     "SecondNumericalIndexHilbertFunctionSpaces/SequenceSpaces.lean": "aa3d53450d4c0761af1539cd685fc2e88df1ae1a83d8b541364a32ef640842f5",
-    "SecondNumericalIndexHilbertFunctionSpaces/TopologicalDichotomy.lean": "7ef6363fdc0d81dca921c0c61b90bacd75ed492198a67576f22683916f05aa0f",
+    "SecondNumericalIndexHilbertFunctionSpaces/TopologicalDichotomy.lean": "9916d005bc224030e65bca667db09e8cd1820714f029775099ab6d04af39f949",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lake-manifest.json": "1d48d406334d2e4f4a1f1a8986f3e68d9555148198032619b3fcf6a2181db453"
   },

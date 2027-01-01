@@ -33,11 +33,14 @@ set_option autoImplicit false
 # Theorem Package 3: Topological Dichotomy on `C(K, H)` (`CL-02(2)`, `CL-03(1)`, `CL-03(2)`)
 
 Proves unconditionally in pure-kernel Lean 4:
-- Theorem 3.2 (`cl02_extremally_disconnected`, `CL-02(2)`): Dedekind completeness of `C(K, ℝ)` for
+- Theorem 24 (`cl02_extremally_disconnected`, `CL-02(2)`): Dedekind completeness of `C(K, ℝ)` for
   extremally disconnected compact Hausdorff `K`, regular decomposition of scalar operators,
-  comeager agreement with pointwise Riesz–Markov–Kakutani diagonal atoms, pointwise atomic
-  residual bound `≤ √(343/243) * v(T)`, contractive projection `P : L(C(K, H)) → Z(C(K, H))`, and
-  exact value `n'(C(K, H)) = √(243/343)` whenever `|K| ≥ 2` and `2 ≤ dim H < ∞`.
+  comeager agreement with pointwise Riesz–Markov–Kakutani diagonal atoms (for positive operators on
+  `C(K, ℝ)`), comeager pointwise atomic residual bound
+  `‖T x t - skewPart (M t) (x t)‖ ≤ √(343/243) * v(T) * ‖x‖` and contractive projection
+  `P : L(C(K, H)) → Z(C(K, H))` with `‖T - P T‖ ≤ √(343/243) * v(T)` for nonempty `K` and
+  finite-dimensional real Hilbert space `H` with `2 ≤ dim H`, and exact value
+  `n'(C(K, H)) = √(243/343)` whenever `|K| ≥ 2`.
 - Theorem 3.4 (`cl03_retraction_criterion`, `CL-03(1)`): For every nonempty compact Hausdorff `K`,
   every finite-dimensional real Hilbert space `H` with `2 ≤ dim H < ∞`, and every closed subset
   `F ⊆ K` whose complement `Fᶜ` is not `C*`-embedded in `K` (`¬ IsCStarEmbedded Fᶜ`), if `F`
@@ -64,7 +67,7 @@ open scoped CompactlySupported MeasureTheory Topology
 
 namespace SecondNumericalIndexHilbertFunctionSpaces
 
-/-! ### Section 1: Theorem 3.2 (`CL-02(2)` — Extremally Disconnected Compact Hausdorff `K`) -/
+/-! ### Section 1: Theorem 24 (`CL-02(2)` — Extremally Disconnected Compact Hausdorff `K`) -/
 
 section ExtremallyDisconnectedTheorem
 
@@ -1397,7 +1400,7 @@ private theorem cl02BuildAtomicField {H : Type*} [ExtremallyDisconnected K]
 
 end ExtremallyDisconnectedTheorem
 
-/-- Theorem 3.2 (`CL-02(2)`): Contractive projection onto `Z(C(K, H))` with residual bound
+/-- Theorem 24 (`CL-02(2)`): Contractive projection onto `Z(C(K, H))` with residual bound
 `‖T - P T‖ ≤ √(343/243) * v(T)` for every nonempty extremally disconnected compact Hausdorff `K`
 and finite-dimensional real Hilbert space `H` with `2 ≤ dim H`, and exact second numerical
 index `n'(C(K, H)) = √(243/343)` (making the residual bound sharp) when `|K| ≥ 2`. -/

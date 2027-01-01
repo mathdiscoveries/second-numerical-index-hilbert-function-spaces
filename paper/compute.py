@@ -627,7 +627,7 @@ def check_positivity_constant(ok, k):
     d_lo = ci_lo + s_lo * (ci_lo + 1)
     d_hi = ci_hi + s_hi * (ci_hi + 1)
     ok(d_lo < d_hi)
-    ok(2 < d_lo)  # the residual bound exceeds 2V
+    ok(2 < d_lo)  # the coefficient exceeds 2, so the bound is at least 2V for V ≥ 0
     ok(0 <= k < 10**4)
     ok(k * d_hi < 10**4)  # k/10^4 < 1/d
     ok(10**4 < (k + 1) * d_lo)  # 1/d < (k+1)/10^4

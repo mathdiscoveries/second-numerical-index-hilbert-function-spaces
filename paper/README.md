@@ -22,3 +22,4 @@ These files belong to the edition 2026-12-30-v5 of the paper.
 
 - `numbers.json`: the name of the file format is neutral and notes of the build are left out. SHA-256 of the original: `a28fcc2a6545fd0376dd4d045bf01453d464a680014e87e43ada95127ae1020c`; of this copy: `07776cccbe4df5e32cfbf1c65be6e66599e7d6600a1aee8874a0aae76a68443d`.
 - `ouropen_emit.py`: internal names in comments and messages are neutral, and the output always goes beside the script. Also, the description explains local file access. SHA-256 of the original: `f5a947a8a647e84e2a21dee47c8337de977d36fbbb3e87255c241f7c8753f99d`; of this copy: `e46084afd6a7709245362cf87a8d4a1d521dc233348d2c63a7a5fe151cdf1d5c`.
+- `compute.py`: the descriptions are those of the corrected paper; the code is the same. SHA-256 of the original: `ef97ead803fadf9231489fa7a2b3802231ff731df2ebcf1ef7a91dc57e314b11`; of this copy: `e6a5e8337450e57dad1803479f8d2b96b3f2159f9a623fc76f0b64c8e31794fc`.
