@@ -5,7 +5,7 @@
       "orcid": "0000-0001-6221-9014"
     }
   ],
-  "title": "Second Numerical Index of Hilbert-Valued Sequence, C(K, H), Bochner L_1, L_infty, and Dual Measure Spaces",
+  "title": "Second numerical index of Hilbert-valued function and measure spaces",
   "description": "This Lean 4 package extends doi:10.5281/zenodo.24748512 and doi:10.5281/zenodo.25377688 with 32 compared declarations on the second numerical index n'. Let K be compact Hausdorff. For any real inner product space H, Z(C(K,H)) consists of bounded SOT-continuous skew multipliers. Now assume H is a real Hilbert space with dim H>=2. For |Gamma|>=2 with decidable equality, c_0(Gamma,H), l_infty(Gamma,H) and l_1(Gamma,H) have index c=sqrt(243/343) and contractive projections onto their zero-radius operators. For finite K with |K|>=2, n'(C(K,H))=c. For separable H and any positive measure mu with dim L_1(mu,R)>=2, n'(L_1(mu,H))=c. For finite-dimensional H, n'(L_infty(mu,H))=c when mu is a sigma-finite positive measure and dim L_infty(mu,R)>=2. With H still finite-dimensional and |K|>=2, n'(C(K,H)*)=c. Then n'(C(K,H))=c for extremally disconnected K, while a non-isolated G_delta point or the CL-03(1) retraction/extension criterion gives n'(C(K,H))=1/2 and a dual gap exceeding 0.3416. For infinite-dimensional H, n'(C(K,H))<=1/2 for infinite K and n'(C(K,H))<0.4757 if K has a non-isolated G_delta point. Also n'(c(l_2))>0.2335. Standard axioms, 0 sorry in the proved library, 0 native_decide. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/second-numerical-index-hilbert-function-spaces",
   "upload_type": "software",
   "access_right": "open",

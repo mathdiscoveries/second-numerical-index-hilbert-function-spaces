@@ -1,4 +1,4 @@
-# Second Numerical Index of Hilbert-Valued Function Spaces (Lean 4)
+# Second numerical index of Hilbert-valued function and measure spaces (Lean 4)
 
 Pure-kernel Lean 4 (`v4.35.0` + Mathlib `v4.35.0`) formalization checking **32 compared declarations** (14 theorems, 7 propositions, 9 corollaries, and 2 supporting lemmas: `isFSpace_of_isBasicallyDisconnected`, `isFSpace_no_nonIsolated_gDelta`) across Claims `CL-01`–`CL-07` on the second numerical index $n'(X)$ of real Hilbert-valued function and sequence spaces:
 
