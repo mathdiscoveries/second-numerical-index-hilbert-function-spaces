@@ -25,10 +25,10 @@ Every Lean declaration in `Solution.lean` is proved self-containedly inside Lean
 
 ## Open Mathematical Problems Outside `CL-01`–`CL-07`
 
-Section 10 of the companion paper discusses the following questions.
+Sections 7 and 10 of the companion paper discuss the following open questions. The question about the Stone–Čech remainder of $\mathbb{N}$ appears in Section 7, after Theorem 39 and in Figure 2.
 
-1. Determining $n'(C(\beta\mathbb{N} \setminus \mathbb{N}, \ell_2^2))$ in ZFC, and deciding whether any compact Hausdorff $K$ attains a value strictly between $1/2$ and $c$ for finite-dimensional $H$ ($\dim H \ge 2$).
-2. Determining the exact value of $n'(c(\ell_2)) \in (0.2335, 0.4757)$, and deciding whether $n'(C(K, \ell_2)) > 0$ for every infinite compact Hausdorff $K$ (in particular for the compact metric space $[0, 1]$ and for the non-sequential space $\beta\mathbb{N}$).
+1. Determining $n'(C(\beta\mathbb{N} \setminus \mathbb{N}, H))$ ($2 \le \dim H < \infty$; Section 7), and deciding whether any compact Hausdorff $K$ attains a value strictly between $1/2$ and $c$ for finite-dimensional $H$ ($\dim H \ge 2$; Sections 7 and 10).
+2. Determining the exact value of $n'(c(\ell_2)) \in (0.2335, 0.4757)$, and deciding whether $n'(C(K, H)) > 0$ for every infinite compact Hausdorff $K$ and infinite-dimensional $H$ (e.g., $\beta\mathbb{N}$; Section 10).
 
 ## Other cases outside the stated scope
 
